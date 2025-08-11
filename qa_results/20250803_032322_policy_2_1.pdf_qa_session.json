@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250803_032322",
+    "filename": "policy_2_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_2.pdf",
+    "processing_date": "2025-08-03T03:23:22.883132"
+  },
+  "document_info": {
+    "filename": "policy_2_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "4.74s",
+      "text_extraction": "0.26s",
+      "embedding_creation": "3.63s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "3.64s",
+      "qa_processing": "2.14s",
+      "total": "10.84s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the deductible?",
+      "answer": "The deductible is not explicitly mentioned in the provided context. However, the context mentions a \"No Claim Discount\" (NCD) which may be similar to a deductible. The NCD is a discount applied to the base premium if no claims are made during the policy year."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the conditions?",
+      "answer": "The conditions refer to the terms and conditions of the policy, which must be fulfilled by the insured person for the company to make any payment for claims arising under the policy."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the policy term?",
+      "answer": "one policy year, two policy years, or three policy years"
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

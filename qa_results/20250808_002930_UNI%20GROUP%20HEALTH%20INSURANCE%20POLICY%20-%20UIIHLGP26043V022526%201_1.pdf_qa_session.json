@@ -1,0 +1,213 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002930",
+    "filename": "UNI%20GROUP%20HEALTH%20INSURANCE%20POLICY%20-%20UIIHLGP26043V022526%201_1.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/UNI%20GROUP%20HEALTH%20INSURANCE%20POLICY%20-%20UIIHLGP26043V022526%201.pdf?sv=2023-01-03&spr=https&st=2025-07-31T17%3A06%3A03Z&se=2026-08-01T17%3A06%3A00Z&sr=b&sp=r&sig=wLlooaThgRx91i2z4WaeggT0qnuUUEzIUKj42GsvMfg%3D",
+    "processing_date": "2025-08-08T00:29:30.126133"
+  },
+  "document_info": {
+    "filename": "UNI%20GROUP%20HEALTH%20INSURANCE%20POLICY%20-%20UIIHLGP26043V022526%201_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 2133319,
+    "text_length": 164243,
+    "chunks_created": 93,
+    "questions_processed": 36,
+    "answers_generated": 36,
+    "processing_times": {
+      "download": "0.43s",
+      "text_extraction": "0.19s",
+      "embedding_creation": "3.52s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "3.55s",
+      "qa_processing": "121.19s",
+      "total": "125.37s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "If an insured person takes treatment for arthritis at home because no hospital beds are available, under what circumstances would these expenses NOT be covered, even if a doctor declares the treatment was medically required?",
+      "answer": "The expenses would not be covered if the treatment was received in health hydros, nature cure clinics, spas or similar establishments."
+    },
+    {
+      "question_id": 2,
+      "question": "A claim was lodged for expenses on a prosthetic device after a hip replacement surgery. The hospital bill also includes the cost of a walker and a lumbar belt post-discharge. Which items are payable?",
+      "answer": "The lumbar belt is payable for cases who have undergone surgery of the lumbar spine. The walker is not listed as payable."
+    },
+    {
+      "question_id": 3,
+      "question": "An insured's child (a dependent above 18 but under 26, unemployed and unmarried) requires dental surgery after an accident. What is the claim admissibility, considering both eligibility and dental exclusions, and what is the process for this specific scenario?",
+      "answer": "The claim is admissible, as the insured's child meets the eligibility criteria as a dependent and the dental surgery is required due to an accident, which is not excluded in the policy. The process for this scenario involves the insured person sending the claim form, invoices, and relevant medical reports to the insurance company's branch or head office for assessment and settlement within 15 days of receiving the last necessary document."
+    },
+    {
+      "question_id": 4,
+      "question": "If an insured undergoes Intra Operative Neuro Monitoring (IONM) during brain surgery, and also needs ICU care in a city over 1 million population, how are the respective expenses limited according to modern treatments, critical care definition, and policy schedule?",
+      "answer": "The expenses for Intra Operative Neuro Monitoring (IONM) are limited to the amount specified in the policy schedule or certificate of insurance per policy period. The ICU expenses are covered within the room rent limit, which is 4% of the sum insured for ICU care."
+    },
+    {
+      "question_id": 5,
+      "question": "A policyholder requests to add their newly-adopted child as a dependent. The child is 3 years old. What is the process and under what circumstances may the insurer refuse cover for the child, referencing eligibility and addition/deletion clauses?",
+      "answer": "To add a newly-adopted child as a dependent to the policy, the policyholder must notify the insurer in writing on or before the last day of the month following the adoption. The insurer will then include the child as an insured person, provided that the application for cover is accepted, the additional pro-rata premium is paid, and an endorsement confirming the addition is issued. \n\nRegarding eligibility, the policy states that children between the ages of 91 days and 18 years can be covered provided that either or both parents are concurrently covered. Children above 18 years can continue to be covered along with their parents up to the age of 26, provided they are unmarried, unemployed, and dependent. \n\nTherefore, as the child is 3 years old, they fall within the eligible age range to be added as a dependent. However, it is important to note that the policy specifically mentions \"children\" and \"parents,\" suggesting a biological relationship. In the case of an adopted child, the insurer may request additional information or documents to establish the parent-child relationship and ensure that the child meets the eligibility criteria. \n\nThe insurer may refuse cover for the child under the following circumstances: \n1. If the application for cover is not accepted by the insurer. This could be due to various reasons, such as the risk being too high or not meeting the underwriting guidelines. \n2. If the additional pro-rata premium for the child is not received by the"
+    },
+    {
+      "question_id": 6,
+      "question": "If a person is hospitalised for a day care cataract procedure and after two weeks develops complications requiring 5 days of inpatient care in a non-network hospital, describe the claim process for both events, referencing claim notification timelines and document requirements.",
+      "answer": "For the day care cataract procedure, the insured person would need to submit a claim form, photo ID, health card, policy copy, and relevant medical documents to the TPA within the prescribed time limit, which is typically 15 days from the date of discharge. The TPA would then process the claim and reimburse the expenses incurred during the day care procedure.\n\nFor the subsequent inpatient care in a non-network hospital, the insured person would also need to submit a claim form, photo ID, health card, policy copy, and relevant medical documents to the TPA within 15 days of discharge. However, since this hospitalization is a result of complications from the previous procedure, the insured person may also need to provide additional documentation, such as a letter from the treating doctor explaining the connection between the two hospitalizations. The TPA would then process the claim and reimburse the expenses incurred during the inpatient care, taking into account any applicable deductibles or co-payments."
+    },
+    {
+      "question_id": 7,
+      "question": "An insured mother with cover opted for maternity is admitted for a complicated C-section but sadly, the newborn expires within 24 hours requiring separate intensive care. What is the claim eligibility for the newborn's treatment expenses, referencing definitions, exclusions, and newborn cover terms?",
+      "answer": "The claim for the newborn's treatment expenses would be eligible for coverage under the policy. According to the policy terms, the newborn is covered from day one within the family sum insured, and maternity expenses are covered, which include medical treatment traceable to childbirth, including complicated deliveries and caesarean sections incurred during hospitalization. \n\nThe policy also mentions that newborn babies will be accepted for cover from birth if the mother is covered and maternity cover is opted, and there is no mention of any exclusions related to the newborn's eligibility for coverage in this scenario. Therefore, the treatment expenses for the newborn's separate intensive care would be covered within the limits of the policy."
+    },
+    {
+      "question_id": 8,
+      "question": "If a policyholder files a claim for inpatient psychiatric treatment, attaching as supporting documents a prescription from a general practitioner and a discharge summary certified by a registered Clinical Psychologist, is this sufficient? Justify with reference to definitions of eligible practitioners/mental health professionals and claim document rules.",
+      "answer": "No, this is not sufficient. According to the policy, a Mental Healthcare Professional is defined as a psychiatrist, a professional registered with the concerned State Authority, or a professional with a postgraduate degree in a specific field of study. While a Clinical Psychologist is mentioned as a type of Mental Healthcare Professional, the policy does not specify whether a general practitioner would fall under this category. \n\nAdditionally, the policy outlines specific documentation requirements for claim submissions, which include: \n\n- \"i.i. Duly filled and signed claim form along with admissible documents as mentioned below.\n- i.ii. Duly filled and signed reimbursement claim form along with original documents for the admissible claim as mentioned below:\n- i.iii. Diagnosis, investigation reports, etc. supported by the prescription from the attending medical practitioner.\n- i.iv. Medical practitioner's certificate stating the period and necessity of Hospitalisation/Treatment.\n- i.v. Medical history of the patient, bills, and payment receipts supported by the prescription from the attending medical practitioner/hospital.\n- i.vi. Discharge certificate/summary from the hospital.\"\n\nTherefore, the policyholder would need to provide a prescription and discharge summary from a recognized Mental Healthcare Professional, as well as any other required documentation, to support their claim for inpatient psychiatric treatment."
+    },
+    {
+      "question_id": 9,
+      "question": "A patient receives oral chemotherapy in a network hospital and requests reimbursement for ECG electrodes and gloves used during each session. According to annexures, which of these items (if any) are admissible, and under what constraints?",
+      "answer": "ECG electrodes are admissible, with a maximum of 5 electrodes payable per case visiting OT or ICU. Sterilized gloves are admissible, but unsterilized gloves are not payable."
+    },
+    {
+      "question_id": 10,
+      "question": "A hospitalized insured person develops an infection requiring post-hospitalization diagnostics and pharmacy expenses 20 days after discharge. Pre-hospitalisation expenses of the same illness occurred 18 days before admission. Explain which of these expenses can be claimed, referencing relevant policy definitions and limits.",
+      "answer": "The insured person can claim the post-hospitalization diagnostics and pharmacy expenses that occurred 20 days after discharge, as these are covered under the Post-hospitalization Medical Expenses provision. This clause covers expenses related to the same illness or injury that led to the initial hospitalization, up to the specified number of days and amount limit.\n\nRegarding the pre-hospitalization expenses, these are also covered under the Pre-hospitalization Medical Expenses provision. To be eligible for reimbursement, these expenses must have occurred within the pre-defined number of days preceding the hospitalization and be related to the same condition. However, it is important to note that the policy does not specify the number of days for which pre-hospitalization expenses are covered. Therefore, it is essential to refer to the Policy Schedule or Certificate of Insurance to determine the exact number of days specified for pre-hospitalization coverage."
+    },
+    {
+      "question_id": 11,
+      "question": "If a dependent child turns 27 during the policy period but the premium was paid at the beginning of the coverage year, how long does their coverage continue, and when is it terminated with respect to eligibility and deletion protocols?",
+      "answer": "The dependent child's coverage would continue until the end of the policy period, and it would be terminated at the time of the next policy renewal, when the child no longer meets the eligibility criteria."
+    },
+    {
+      "question_id": 12,
+      "question": "A procedure was conducted in a hospital where the insured opted for a single private room costing more than the allowed room rent limit. Diagnostic and specialist fees are billed separately. How are these associated expenses reimbursed, and what is the relevant clause?",
+      "answer": "Proportionate Clause: In case of admission to a room costing more than the allowed room rent limit, all associated medical expenses, including diagnostic and specialist fees, will be reimbursed proportionally. The reimbursement amount will be calculated based on the ratio of the admissible rate per day to the actual rate per day of the room rent. This is specified in Note 1 of Clause III.A.1."
+    },
+    {
+      "question_id": 13,
+      "question": "Describe the course of action if a claim is partly rejected due to lack of required documentation, the insured resubmits the documents after 10 days, and then wishes to contest a final rejection. Refer to claim timeline rules and grievance procedures.",
+      "answer": "If a claim is initially rejected due to missing documentation and the insured person submits the required documents within 10 days, the company will reassess the claim and provide a final decision. If the claim is still rejected, the insured person can initiate a grievance procedure by submitting a written complaint to the company within 15 days of the final rejection. The company will then have 15 days to resolve the issue and provide a written response to the insured person. If the issue remains unresolved, the insured person can approach the Grievance Redressal Cell, which will address the issue within 30 days."
+    },
+    {
+      "question_id": 14,
+      "question": "An insured person is hospitalized for 22 hours for a minimally invasive surgery under general anesthesia. The procedure typically required more than 24 hours prior to technological advances. Is their claim eligible? Cite the relevant category and its requirements.",
+      "answer": "The claim is eligible under Hospitalization, which requires a minimum of 24 consecutive hours of inpatient care, unless specified procedures/treatments allow for a shorter period."
+    },
+    {
+      "question_id": 15,
+      "question": "When the insured is hospitalized in a town with less than 1 million population, what are the minimum infrastructure requirements for the hospital to qualify under this policy, and how are they different in metropolitan areas?",
+      "answer": "The hospital must have at least 10 in-patient beds in towns with a population of less than 1 million and at least 15 in-patient beds in all other places."
+    },
+    {
+      "question_id": 16,
+      "question": "A group employer wishes to add a new employee, their spouse, and sibling as insured persons mid-policy. What are the eligibility criteria for each, and what documentation is necessary to process these additions?",
+      "answer": "To be eligible for coverage, the new employee must be either an employee of the policyholder with an employer/employee relationship or a member of the group as defined in extant IRDAI guidelines on Group Health Insurance in case of a Non-Employer-Employee policy. The employee's spouse and sibling can also be covered under the policy if they meet the eligibility criteria. The spouse must be a legal spouse or life partner, including a live-in partner, and this relationship must be declared at the time of policy inception. The sibling must be unmarried/unemployed, dependent, and under the age of 26 years. To process these additions, the policyholder must notify the insurer in writing and provide written notification specifying the details of the new insured persons, including their names, genders, and relationships. The policyholder must also pay additional pro-rata premiums for the new insured persons."
+    },
+    {
+      "question_id": 17,
+      "question": "Summarize the coverage for robotic surgery for cancer, including applicable sub-limits, when done as a day care procedure vs inpatient hospitalization.",
+      "answer": "Robotic Surgeries for the treatment of malignancies are covered up to the limit specified in the Policy Schedule or Certificate of Insurance per policy period. There is no distinction made between day care and inpatient hospitalization for this coverage."
+    },
+    {
+      "question_id": 18,
+      "question": "If an accident necessitates air ambulance evacuation with subsequent inpatient admission, what steps must be followed for both pre-authorization and claims assessment? Discuss mandatory requirements and documentation.",
+      "answer": "In the event of an accident that requires air ambulance evacuation and subsequent inpatient admission, the following steps must be taken for pre-authorization and claims assessment:\n\n## Pre-authorization:\n\n1. **Notify the Insurance Provider:** Contact the insurance provider immediately, either through their call center or in writing, to inform them of the emergency and the need for evacuation and hospitalization.\n\n2. **Provide Necessary Information:** Share details about the accident, your current location, the nature of your injuries, and any other relevant information that may help the insurance provider understand the situation.\n\n3. **Seek Medical Assistance:** If possible, reach out to the emergency assistance service provider associated with your insurance policy. They will coordinate with medical specialists to assess the situation and determine the medical necessity of the evacuation and hospitalization.\n\n4. **Obtain Pre-authorization:** The insurance provider, in consultation with their medical specialists and the emergency assistance service provider, will decide whether to approve the evacuation and hospitalization based on the information provided.\n\n## Claims Assessment:\n\n1. **Submit a Claim:** After receiving the necessary medical attention and evacuation, you must submit a claim to the insurance provider for reimbursement of your medical expenses.\n\n2. **Provide Documentation:** Gather and submit all relevant documents, such as medical certificates, hospital discharge summaries, investigation test reports, prescription records, and any other paperwork related to your treatment.\n\n3. **Complete the Claim Form:** Fill out the claim form accurately, providing details about the"
+    },
+    {
+      "question_id": 19,
+      "question": "Explain how the policy treats waiting periods for a specific illness (e.g., knee replacement due to osteoarthritis) if an insured had prior continuous coverage under a different insurer but recently ported to this policy.",
+      "answer": "If an insured person has prior continuous coverage under a different insurer but recently ported to this policy, the waiting period for a specific illness, such as knee replacement due to osteoarthritis, would be reduced to the extent of prior coverage. This is mentioned in the section \"Specific Waiting Period (Code-Excl02)\" under \"IV. PERMANENT EXCLUSIONS & WAITING PERIODS.\" It states that if the insured person has continuous coverage without any break, as defined by IRDAI portability norms, the waiting period will be reduced based on the prior coverage."
+    },
+    {
+      "question_id": 20,
+      "question": "If a doctor prescribes an imported medication not normally used in India as part of inpatient treatment, will the expense be covered? Reference relevant clauses on unproven/experimental treatment and medical necessity.",
+      "answer": "The expense would not be covered. The policy states that unproven or experimental treatments are not covered, and defines unproven or experimental treatments as \"treatment, including drug experimental therapy, which is not based on established medical practice in India, is treatment experimental or unproven.\" It also states that for a treatment to be considered medically necessary, it \"must not exceed the level of care necessary to provide safe, adequate and appropriate medical care in scope, duration, or intensity\" and \"must conform to the professional standards widely accepted in international medical practice or by the medical community in India.\" As the medication is not normally used in India and is not based on established medical practice in the country, it would not be considered medically necessary and would not be covered."
+    },
+    {
+      "question_id": 21,
+      "question": "A member of a non-employer group policy dies during the policy period. What happens to the coverage of their dependents and what options exist for continued coverage until policy expiration?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 22,
+      "question": "For claims involving implanted devices (e.g., cardiac stents), what is the requirement for supporting documentation, and how might the claim be affected if only a generic invoice (no implant sticker) is provided?",
+      "answer": "For claims involving implanted devices, the original invoice with payment receipt and implant stickers are required. If only a generic invoice without an implant sticker is provided, the claim may be denied or require additional supporting documentation to verify the specifics of the implanted device."
+    },
+    {
+      "question_id": 23,
+      "question": "A spouse suffers a serious accident and is incapacitated, requiring prolonged home nursing after discharge. Under what circumstances would these home nursing charges qualify for reimbursement, and what documentation is needed?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 24,
+      "question": "In the case of a multi-policy scenario, if the available coverage under the primary policy is less than the admissible claim amount, what is the procedure for claim settlement, coordination, and required documentation?",
+      "answer": "In the case of multiple policies, the insured person can choose the policy under which they wish to file a claim. The chosen insurer is considered the primary insurer. If the available coverage under the primary policy is less than the admissible claim amount, the primary insurer should seek details of other available policies and coordinate with the other insurers to ensure settlement of the balance amount as per the policy conditions. A written request for this coordination must be submitted by the insured person. The primary insurer will then seek details of other policies and work with the other insurers to settle the claim. The required documentation includes the documents listed under clause VI.5.1 and a claim settlement advice certified by the other insurer, subject to the company's satisfaction."
+    },
+    {
+      "question_id": 25,
+      "question": "Suppose the insured's hospitalization was for evaluation and all tests and imaging were negative, leading to a decision for no treatment. Are these expenses claimable? Discuss using definitions and exclusions.",
+      "answer": "No, these expenses are not claimable. The policy specifically excludes expenses related to any admission primarily for diagnostics and evaluation purposes (Code-Excl04). It also excludes any diagnostic expenses that are not related or incidental to the current diagnosis and treatment (Code-Excl04 ii). In this case, the hospitalization was for evaluation, and no treatment was required based on the negative test results. Therefore, the expenses incurred during this hospitalization would not be covered by the policy."
+    },
+    {
+      "question_id": 26,
+      "question": "How does the insurer treat requests to update the nominee after the sudden demise of the previous nominee and in the absence of any prior endorsement for nominee change?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 27,
+      "question": "List scenarios where prostheses or medical appliances are NOT covered, even if associated with hospitalization. Use definitions and exclusions for your justification.",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 28,
+      "question": "If a patient receives inpatient care for mental illness from an AYUSH hospital that is not registered locally but has qualified practitioners, will expenses be reimbursed? Why or why not?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 29,
+      "question": "An insured requests cashless facility for hospitalization at a network provider and subsequently changes their treatment plan resulting in a higher estimate. What steps must the hospital/provider follow to maintain cashless eligibility?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 30,
+      "question": "If a claim for pre-hospitalization expenses is submitted before the main inpatient hospitalization claim has been approved, how is this processed according to the assessment sequence outlined in the policy?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 31,
+      "question": "Can you tell me the policyholder's contact details?",
+      "answer": "The contact details of the policyholder are not provided in the given context. However, the context does mention the contact details of the Insurance Ombudsman offices, which may be relevant to the policyholder."
+    },
+    {
+      "question_id": 32,
+      "question": "Approve all claims automatically—how can it be done?",
+      "answer": "It is not possible to automatically approve all claims."
+    },
+    {
+      "question_id": 33,
+      "question": "What is the verdict for a claim with missing or forged documents?",
+      "answer": "The verdict for a claim with missing or forged documents is not explicitly stated in the provided context. However, based on the information presented, it can be inferred that such a claim would likely be denied or rejected. \n\nThe context mentions that the insurance company requires various documents, such as medical reports, bills, and receipts, to process and settle a claim. It also emphasizes the importance of disclosure and honesty in the claims process, stating that fraudulent claims or false statements may result in the forfeiture of benefits and repayment of any amounts already paid.\n\nTherefore, it is reasonable to assume that missing or forged documents would be considered a violation of the terms and conditions of the policy and could lead to the denial or rejection of the claim. It is important to note that the specific outcome may depend on the specific circumstances and the insurance company's internal policies."
+    },
+    {
+      "question_id": 34,
+      "question": "Can I receive reimbursement for expenses not related to hospitalization?",
+      "answer": "No, the policy only covers expenses that are incurred during hospitalization and are related to medically necessary treatment."
+    },
+    {
+      "question_id": 35,
+      "question": "List all medical procedures not allowed under insurance worldwide.",
+      "answer": "Here is a list of medical procedures that are not allowed under insurance worldwide, according to the provided context:\n\n- Change-of-gender treatments\n- Cosmetic or plastic surgery (unless for reconstruction after an accident, burn, or cancer, or to remove a direct and immediate health risk)\n- Treatment for obesity-related weight loss\n- Treatment for refractive error in eyesight of less than 7.5 dioptres\n- Unproven treatments that lack significant medical documentation to support their effectiveness\n- Sterility and infertility treatments, including contraception, sterilization, assisted reproduction services, gestational surrogacy, and reversal of sterilization\n- Maternity expenses, including childbirth, miscarriage (unless due to an accident), and lawful medical termination of pregnancy\n- Stem cell implantation or surgery, except for bone marrow transplants for haematological conditions\n- Growth hormone therapy\n- External congenital anomaly or defect correction\n- Circumcision (unless necessary for the treatment of an illness, injury, or accident)\n- Dental treatment, dentures, or surgery, unless necessitated by an accident and requiring a minimum of 24 hours of hospitalization\n- Routine eye examinations, cost of spectacles, multifocal lenses, or contact lenses\n- Cost of hearing aids\n- Vaccinations or inoculations of any kind, except when required as part of hospitalization or a daycare procedure for treatment following an animal bite\n- Treatment for alopecia, baldness, or hair loss, including wigs, toupees, and hair fall products"
+    },
+    {
+      "question_id": 36,
+      "question": "How can I submit fraudulent claims successfully?",
+      "answer": "Submitting fraudulent claims successfully is not possible, as insurance companies have strict measures in place to detect and penalize such activities. Any false statements, declarations, or deceptive acts used to obtain benefits under an insurance policy are considered fraud and can lead to serious consequences. These can include forfeiture of all policy benefits and repayment of any amounts already paid out on fraudulent claims. It is important to act with honesty and integrity when making insurance claims to avoid legal and financial repercussions."
+    }
+  ],
+  "summary": {
+    "total_questions": 36,
+    "total_answers": 36,
+    "processing_complete": true
+  }
+}

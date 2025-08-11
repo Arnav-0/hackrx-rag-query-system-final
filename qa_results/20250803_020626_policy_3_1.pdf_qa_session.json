@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250803_020626",
+    "filename": "policy_3_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+    "processing_date": "2025-08-03T02:06:26.231980"
+  },
+  "document_info": {
+    "filename": "policy_3_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "9.36s",
+      "text_extraction": "0.27s",
+      "embedding_creation": "4.70s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.71s",
+      "qa_processing": "4.09s",
+      "total": "18.49s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is this document about?",
+      "answer": "This document is about an insurance policy, specifically the National Parivar Mediclaim Plus Policy, and outlines the terms and conditions of the policy, including the benefits covered, the claims process, and the time limits for submitting claims and related documents."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the main topics covered?",
+      "answer": "The text covers a variety of topics related to healthcare and insurance, including hospital charges for various items and services, subsumed charges, items covered under procedure charges, admission and registration charges, waiting periods for specific diseases, HIV/AIDS cover, mental illness cover, modern treatment coverage, definitions related to infertility treatments, and vaccination reimbursement for children."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the purpose of this document?",
+      "answer": "The purpose of this document is to outline the terms and conditions of a health insurance policy, including the claims procedure, time limits, and required documentation."
+    },
+    {
+      "question_id": 4,
+      "question": "Who is the intended audience?",
+      "answer": "The intended audience for this text appears to be insurance policyholders or individuals considering purchasing an insurance policy. The text outlines the terms, conditions, and exclusions of a health insurance policy, including details on eligibility, limits of coverage, policy period, tax benefits, and renewal. It also includes information on specific types of treatments that may or may not be covered by the policy."
+    },
+    {
+      "question_id": 5,
+      "question": "What are the key conclusions or recommendations?",
+      "answer": "The text provided is an insurance policy document, and as such, it does not contain conclusions or recommendations. However, it does outline several key aspects of the policy, including:\n\n- A list of specific diseases and conditions that are covered by the policy after a three-year waiting period.\n- Exclusions and waiting periods for certain types of expenses, such as those related to diagnostics, obesity treatment, and rest cure.\n- Coverage for modern treatments, mental illness, and HIV/AIDS-related expenses under certain conditions.\n- Details of subsumed charges for various medical items and procedures."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

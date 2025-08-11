@@ -1,0 +1,964 @@
+{
+  "catalog_info": {
+    "created_at": "2025-08-03T01:51:10.953697",
+    "bucket_name": "hackrx-pdf-documents",
+    "region": "us-east-1",
+    "total_pdfs": 18,
+    "successful_uploads": 18,
+    "pdfs_with_questions": 9
+  },
+  "documents": {
+    "./saved_docs/893adfdb43b642e08ab513c794151953.pdf": {
+      "file_info": {
+        "filename": "893adfdb43b642e08ab513c794151953.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/893adfdb43b642e08ab513c794151953.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.638288"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/893adfdb43b642e08ab513c794151953.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/893adfdb43b642e08ab513c794151953.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf": {
+      "file_info": {
+        "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+        "size_bytes": 590035,
+        "size_mb": 0.56,
+        "md5_hash": "1c0105aef18f7455e602d4a6248f5483",
+        "upload_timestamp": "2025-08-03T01:51:10.641108"
+      },
+      "s3_info": {
+        "s3_key": "documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/policy_4.pdf": {
+      "file_info": {
+        "filename": "policy_4.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_4.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.643700"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_4.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./saved_docs/policy_3.pdf": {
+      "file_info": {
+        "filename": "policy_3.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_3.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.646408"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_3.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_150408_policy_3.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, coverage is limited to two deliveries or terminations during the lifetime of the policy. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses for a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% is offered on the base premium."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, there is a benefit for preventive health check-ups. Expenses for health check-ups shall be reimbursed at the end of a block of two continuous policy years, provided the policy has been continuously renewed with the company without a break. The limit for reimbursement is stated in the Table of Benefits."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as a healthcare facility that meets certain criteria, including having qualified nursing staff, a qualified medical practitioner in charge, a fully equipped operating theatre, and maintaining daily records of patients. It also specifies that a hospital requires admission for a minimum of 24 consecutive hours, except for certain procedures or treatments."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "Yes, there are sub-limits on room rent and ICU charges for Plan A. The room charges and intensive care unit charges per day are payable up to a certain limit, which is specified in the Table of Benefits. However, this limit does not apply if the treatment is for a listed procedure in a Preferred Provider Network (PPN) as a package."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_3.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.07s",
+            "text_extraction": "0.15s",
+            "embedding_creation": "3.43s",
+            "faiss_indexing": "0.00s",
+            "rag_processing": "3.43s",
+            "qa_processing": "3.97s",
+            "total": "7.64s"
+          }
+        }
+      }
+    },
+    "./saved_docs/policy_2.pdf": {
+      "file_info": {
+        "filename": "policy_2.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_2.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.650044"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_2.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_2.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./saved_docs/policy_5.pdf": {
+      "file_info": {
+        "filename": "policy_5.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_5.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.654995"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_5.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_5.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./documents/Arogya_20Sanjeevani_20Policy_20-_20CIN_20-_20U10200WB1906GOI001713_201.pdf": {
+      "file_info": {
+        "filename": "Arogya_20Sanjeevani_20Policy_20-_20CIN_20-_20U10200WB1906GOI001713_201.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/Arogya_20Sanjeevani_20Policy_20-_20CIN_20-_20U10200WB1906GOI001713_201.pdf",
+        "size_bytes": 452255,
+        "size_mb": 0.43,
+        "md5_hash": "646c7d83f1f5e666da0a1b42567eacfc",
+        "upload_timestamp": "2025-08-03T01:51:10.657329"
+      },
+      "s3_info": {
+        "s3_key": "documents/Arogya_20Sanjeevani_20Policy_20-_20CIN_20-_20U10200WB1906GOI001713_201.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Arogya_20Sanjeevani_20Policy_20-_20CIN_20-_20U10200WB1906GOI001713_201.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/77ebf1e994734ef787d9bd54545d0f77.pdf": {
+      "file_info": {
+        "filename": "77ebf1e994734ef787d9bd54545d0f77.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/77ebf1e994734ef787d9bd54545d0f77.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.659859"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/77ebf1e994734ef787d9bd54545d0f77.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/77ebf1e994734ef787d9bd54545d0f77.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/Arogya%2520Sanjeevani%2520Policy%2520-%2520CIN%2520-%2520U10200WB1906GOI001713%25201.pdf": {
+      "file_info": {
+        "filename": "Arogya%2520Sanjeevani%2520Policy%2520-%2520CIN%2520-%2520U10200WB1906GOI001713%25201.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/Arogya%2520Sanjeevani%2520Policy%2520-%2520CIN%2520-%2520U10200WB1906GOI001713%25201.pdf",
+        "size_bytes": 452255,
+        "size_mb": 0.43,
+        "md5_hash": "646c7d83f1f5e666da0a1b42567eacfc",
+        "upload_timestamp": "2025-08-03T01:51:10.661682"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/Arogya%2520Sanjeevani%2520Policy%2520-%2520CIN%2520-%2520U10200WB1906GOI001713%25201.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/Arogya%2520Sanjeevani%2520Policy%2520-%2520CIN%2520-%2520U10200WB1906GOI001713%25201.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/policy.pdf": {
+      "file_info": {
+        "filename": "policy.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.664171"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_135006_policy.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "Yes, the policy covers maternity expenses for female insured persons who have been continuously covered for at least 24 months. The policy covers medical treatment expenses related to childbirth, including complicated deliveries and caesarean sections incurred during hospitalization, as well as expenses towards lawful medical termination of pregnancy during the policy period. There are several exclusions to the maternity coverage, including a waiting period of 24 months, a limit of two deliveries or terminations paid under the policy and its renewals, and an age limit of 18-45 years for the covered female insured person."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% is offered on the base premium."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years, provided the policy has been continuously renewed with the company without a break. The expenses payable are subject to the limit stated in the Table of Benefits."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "Yes, there are sub-limits on room rent and ICU charges for Plan A. The room rent is limited to 1% of the sum insured or the actual cost, whichever is lower, and the ICU charges are limited to 2% of the sum insured or the actual cost, whichever is lower. However, these limits do not apply if the treatment is undergone for a listed procedure in a Preferred Provider Network (PPN) as a package."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.08s",
+            "text_extraction": "0.11s",
+            "embedding_creation": "4.04s",
+            "faiss_indexing": "0.01s",
+            "rag_processing": "4.05s",
+            "qa_processing": "4.06s",
+            "total": "8.43s"
+          }
+        }
+      }
+    },
+    "./saved_docs/policy_6.pdf": {
+      "file_info": {
+        "filename": "policy_6.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_6.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.668266"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_6.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_6.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./saved_docs/document_81bba098accf49fcb47ff289c5b97b37.pdf": {
+      "file_info": {
+        "filename": "document_81bba098accf49fcb47ff289c5b97b37.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/document_81bba098accf49fcb47ff289c5b97b37.pdf",
+        "size_bytes": 1677235,
+        "size_mb": 1.6,
+        "md5_hash": "2f4a05e8c971f3b936226194e94d406d",
+        "upload_timestamp": "2025-08-03T01:51:10.674961"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/document_81bba098accf49fcb47ff289c5b97b37.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/document_81bba098accf49fcb47ff289c5b97b37.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./documents/Super_Splendor_(Feb_2023).pdf": {
+      "file_info": {
+        "filename": "Super_Splendor_(Feb_2023).pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/Super_Splendor_(Feb_2023).pdf",
+        "size_bytes": 17260641,
+        "size_mb": 16.46,
+        "md5_hash": "7d6275b2a1c5f2f675248d4ddf7aec25",
+        "upload_timestamp": "2025-08-03T01:51:10.735737"
+      },
+      "s3_info": {
+        "s3_key": "documents/Super_Splendor_(Feb_2023).pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Super_Splendor_(Feb_2023).pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_150642_Super_Splendor_(Feb_2023)_1.pdf_qa_session.json",
+        "total_questions": 5,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the ideal spark plug gap recommeded",
+            "answer": "The ideal spark plug gap is 0.8-0.9 mm."
+          },
+          {
+            "question_id": 2,
+            "question": "Does this comes in tubeless tyre version",
+            "answer": "Yes, the tyres fitted on this vehicle are of the tubeless type."
+          },
+          {
+            "question_id": 3,
+            "question": "Is it compulsoury to have a disc brake",
+            "answer": "No, it is not compulsory to have a disc brake. However, if you do have a disc brake, it is important to regularly inspect and maintain it for safe and proper functioning. This includes checking the brake fluid level, the brake pads for wear and tear, and cleaning any dirt or mud accumulation."
+          },
+          {
+            "question_id": 4,
+            "question": "Can I put thums up instead of oil",
+            "answer": "No, you should not put thumbs up in your engine instead of oil. It is important to use the recommended grade of engine oil, such as Hero 4T Plus SAE 10W-30 SL Grade (JASO MA2) engine oil, to ensure the optimal performance and longevity of your engine."
+          },
+          {
+            "question_id": 5,
+            "question": "Give me JS code to generate a random number between 1 and 100",
+            "answer": "Here is a JavaScript code that generates a random number between 1 and 100:\n```javascript\nfunction getRandomNumber(min, max) {\n  return Math.floor(Math.random() * (max - min + 1)) + min;\n}\n\nconst randomNumber = getRandomNumber(1, 100);\nconsole.log(randomNumber);\n```\n\nYou can use this code by calling the `getRandomNumber` function with the minimum and maximum values you want (in this case, 1 and 100). The function will then return a random integer between those two values."
+          }
+        ],
+        "processing_info": {
+          "filename": "Super_Splendor_(Feb_2023)_1.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 17260641,
+          "text_length": 117945,
+          "chunks_created": 79,
+          "questions_processed": 5,
+          "answers_generated": 5,
+          "processing_times": {
+            "download": "1.39s",
+            "text_extraction": "0.26s",
+            "embedding_creation": "3.20s",
+            "faiss_indexing": "0.00s",
+            "rag_processing": "3.20s",
+            "qa_processing": "3.86s",
+            "total": "8.74s"
+          }
+        }
+      }
+    },
+    "./documents/policy (2).pdf": {
+      "file_info": {
+        "filename": "policy (2).pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/policy (2).pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.739164"
+      },
+      "s3_info": {
+        "s3_key": "documents/policy (2).pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/policy (2).pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./documents/indian_constitution.pdf": {
+      "file_info": {
+        "filename": "indian_constitution.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/indian_constitution.pdf",
+        "size_bytes": 2413611,
+        "size_mb": 2.3,
+        "md5_hash": "53b05ea1fbdbcb373278f02258b9f900",
+        "upload_timestamp": "2025-08-03T01:51:10.748465"
+      },
+      "s3_info": {
+        "s3_key": "documents/indian_constitution.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/indian_constitution.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/7fc7915fb22447f4897ea49e0529f627.pdf": {
+      "file_info": {
+        "filename": "7fc7915fb22447f4897ea49e0529f627.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/7fc7915fb22447f4897ea49e0529f627.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.752709"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/7fc7915fb22447f4897ea49e0529f627.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/7fc7915fb22447f4897ea49e0529f627.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    },
+    "./saved_docs/policy_1.pdf": {
+      "file_info": {
+        "filename": "policy_1.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/saved_docs/policy_1.pdf",
+        "size_bytes": 704602,
+        "size_mb": 0.67,
+        "md5_hash": "95d3a5f42b8a664faca161260a5c36e9",
+        "upload_timestamp": "2025-08-03T01:51:10.755913"
+      },
+      "s3_info": {
+        "s3_key": "saved_docs/policy_1.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_1.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "source_json": "qa_results/20250802_124758_policy_6.pdf_qa_session.json",
+        "total_questions": 10,
+        "questions": [
+          {
+            "question_id": 1,
+            "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+            "answer": "The grace period for premium payment is thirty days."
+          },
+          {
+            "question_id": 2,
+            "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+            "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+          },
+          {
+            "question_id": 3,
+            "question": "Does this policy cover maternity expenses, and what are the conditions?",
+            "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, only two deliveries or terminations will be covered under the policy and its renewals. Fourth, only one delivery or termination is covered per policy period. Fifth, the policy does not cover maternity expenses of a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and deliveries or terminations within a waiting period of 24 months (unless waived in the case of an accident)."
+          },
+          {
+            "question_id": 4,
+            "question": "What is the waiting period for cataract surgery?",
+            "answer": "One year"
+          },
+          {
+            "question_id": 5,
+            "question": "Are the medical expenses for an organ donor covered under this policy?",
+            "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+          },
+          {
+            "question_id": 6,
+            "question": "What is the No Claim Discount (NCD) offered in this policy?",
+            "answer": "A No Claim Discount (NCD) of flat 5% shall be allowed on the base premium, provided claims are not reported in the expiring Policy."
+          },
+          {
+            "question_id": 7,
+            "question": "Is there a benefit for preventive health check-ups?",
+            "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years."
+          },
+          {
+            "question_id": 8,
+            "question": "How does the policy define a 'Hospital'?",
+            "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases or injuries, or a medical setup within a hospital that has been registered with local authorities and is under the supervision of a qualified medical practitioner. It must also comply with certain criteria, including having qualified nursing staff, a fully equipped operating theatre, and maintaining daily patient records."
+          },
+          {
+            "question_id": 9,
+            "question": "What is the extent of coverage for AYUSH treatments?",
+            "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+          },
+          {
+            "question_id": 10,
+            "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+            "answer": "There are sub-limits on room rent and ICU charges for Plan A."
+          }
+        ],
+        "processing_info": {
+          "filename": "policy_6.pdf",
+          "file_type": "PDF",
+          "file_size_bytes": 704602,
+          "text_length": 111928,
+          "chunks_created": 69,
+          "questions_processed": 10,
+          "answers_generated": 10,
+          "processing_times": {
+            "download": "0.42s",
+            "text_extraction": "0.28s",
+            "rag_processing": "2.81s",
+            "qa_processing": "7.10s",
+            "total": "10.67s"
+          }
+        }
+      }
+    },
+    "./documents/principia_newton.pdf": {
+      "file_info": {
+        "filename": "principia_newton.pdf",
+        "full_path": "/mnt/Project/Projects/hackrx-hackathon/documents/principia_newton.pdf",
+        "size_bytes": 60451456,
+        "size_mb": 57.65,
+        "md5_hash": "58d21ea2043bfa351d6cdbef3f2f1a65",
+        "upload_timestamp": "2025-08-03T01:51:10.953675"
+      },
+      "s3_info": {
+        "s3_key": "documents/principia_newton.pdf",
+        "public_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/principia_newton.pdf",
+        "bucket": "hackrx-pdf-documents"
+      },
+      "questions_data": {
+        "total_questions": 0,
+        "questions": [],
+        "note": "No matching QA data found"
+      }
+    }
+  },
+  "summary": {
+    "files_by_folder": {
+      "./saved_docs": 12,
+      "./documents": 6
+    },
+    "total_questions": 85,
+    "unique_question_sources": 10
+  }
+}

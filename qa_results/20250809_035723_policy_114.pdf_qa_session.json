@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_035723",
+    "filename": "policy_114.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T03:57:23.848108"
+  },
+  "document_info": {
+    "filename": "policy_114.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.72s",
+      "text_extraction": "0.11s",
+      "embedding_creation": "3.33s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "3.49s",
+      "qa_processing": "3.36s",
+      "total": "7.98s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Yes, the policy covers maternity expenses, including medical treatment expenses related to childbirth, complicated deliveries, and caesarean sections incurred during hospitalization, as well as expenses towards lawful medical termination of pregnancy during the policy period. The female insured person must have been continuously covered for at least 24 months before availing of this benefit. There are also exclusions, such as for insured persons below 18 and above 45 years of age, and a waiting period of 24 months."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

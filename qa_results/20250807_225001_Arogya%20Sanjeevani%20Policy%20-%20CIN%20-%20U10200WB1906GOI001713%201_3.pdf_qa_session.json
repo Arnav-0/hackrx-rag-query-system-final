@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250807_225001",
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_3.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201.pdf?sv=2023-01-03&st=2025-07-21T08%3A29%3A02Z&se=2025-09-22T08%3A29%3A00Z&sr=b&sp=r&sig=nzrz1K9Iurt%2BBXom%2FB%2BMPTFMFP3PRnIvEsipAX10Ig4%3D",
+    "processing_date": "2025-08-07T22:50:01.275328"
+  },
+  "document_info": {
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_3.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 452255,
+    "text_length": 77967,
+    "chunks_created": 49,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.14s",
+      "text_extraction": "0.08s",
+      "embedding_creation": "1.91s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.00s",
+      "qa_processing": "4.10s",
+      "total": "6.55s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "I have raised a claim for hospitalization for Rs 200,000 with HDFC, and it's approved. My total expenses are Rs 250,000. Can I raise the remaining Rs 50,000 with you?",
+      "answer": "No information was given about the insurance company you are asking about, but it seems like you are asking about the National Insurance Co. Ltd. based on the context. In that case, the answer is that it depends on what the remaining Rs 50,000 are for. If the remaining amount is for post-hospitalization medical expenses, then it may be covered by the policy. However, if the remaining amount is for something that is not covered by the policy, such as baby food or beauty services, then it would not be reimbursed."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

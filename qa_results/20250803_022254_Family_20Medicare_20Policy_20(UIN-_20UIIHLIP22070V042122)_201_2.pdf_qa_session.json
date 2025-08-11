@@ -1,0 +1,32 @@
+{
+  "session_info": {
+    "timestamp": "20250803_022254",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_2.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T02:22:54.950571"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_2.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 0,
+    "answers_generated": 0,
+    "processing_times": {
+      "download": "5.30s",
+      "text_extraction": "0.32s",
+      "embedding_creation": "4.74s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.75s",
+      "qa_processing": "0.00s",
+      "total": "10.43s"
+    }
+  },
+  "qa_pairs": [],
+  "summary": {
+    "total_questions": 0,
+    "total_answers": 0,
+    "processing_complete": true
+  }
+}

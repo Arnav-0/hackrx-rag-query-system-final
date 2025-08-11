@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002955",
+    "filename": "Mediclaim%20Insurance%20Policy.docx",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Test%20/Mediclaim%20Insurance%20Policy.docx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A42%3A14Z&se=2026-08-05T18%3A42%3A00Z&sr=b&sp=r&sig=yvnP%2FlYfyyqYmNJ1DX51zNVdUq1zH9aNw4LfPFVe67o%3D",
+    "processing_date": "2025-08-08T00:29:55.954938"
+  },
+  "document_info": {
+    "filename": "Mediclaim%20Insurance%20Policy.docx",
+    "file_type": "DOCX",
+    "file_size_bytes": 39974,
+    "text_length": 76731,
+    "chunks_created": 46,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "0.11s",
+      "text_extraction": "0.02s",
+      "embedding_creation": "2.25s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.27s",
+      "qa_processing": "4.22s",
+      "total": "6.65s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What types of hospitalization expenses are covered, and what are the limits for room and ICU expenses?",
+      "answer": "The policy covers hospitalization expenses for illness, diseases, or injuries sustained by the insured person. Room and boarding expenses are covered up to 1% of the sum insured or Rs. 5000 per day, whichever is less. ICU expenses are covered up to 2% of the sum insured or Rs. 10,000 per day, whichever is less."
+    },
+    {
+      "question_id": 2,
+      "question": "What is domiciliary hospitalization, and what are its key exclusions?",
+      "answer": "Domiciliary hospitalization is medical treatment for an illness, disease, or injury that would typically require care in a hospital but is instead taken at home due to specific circumstances, such as the patient's condition not allowing for removal to a hospital or the unavailability of rooms in a hospital. The key exclusions for domiciliary hospitalization include expenses incurred for pre and post-hospital treatment and treatment for various diseases, including asthma, bronchitis, chronic nephritis, diarrhea, diabetes, epilepsy, hypertension, influenza, and tonsillitis, among others."
+    },
+    {
+      "question_id": 3,
+      "question": "What are the benefits and limits of Ambulance Services?",
+      "answer": "Ambulance services are reimbursable at 1% of the sum insured or Rs 2000, whichever is less, when a patient needs to be transported from their residence to a hospital emergency ward or ICU, or between hospitals/nursing homes for better medical facilities."
+    },
+    {
+      "question_id": 4,
+      "question": "What are the benefits and limits of telemedicine and maternity coverage under this policy?",
+      "answer": "Telemedicine coverage includes expenses incurred by the insured for telemedicine/teleconsultation with a registered medical practitioner for the diagnosis and treatment of a disease/illness covered under the policy. The limit of amount payable for telemedicine is a maximum of Rs. 2,000 per insured person and/or per family for a policy period. \n\nMaternity coverage is an optional cover that can be obtained by paying an additional 10% of the total basic premium for all insured persons under the policy. It covers expenses related to normal delivery, caesarean section, or abdominal operation for extra-uterine pregnancy after a waiting period of 9 months. The maximum benefit allowable under this clause is up to Rs. 50,000, including pre-natal and post-natal expenses if admitted to a hospital/nursing home."
+    },
+    {
+      "question_id": 5,
+      "question": "What are the waiting periods for pre-existing diseases and specified diseases or procedures?",
+      "answer": "The waiting period for pre-existing diseases is 36 months, while the waiting period for specified diseases or procedures varies depending on the condition and can range from 90 days to 3 years."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

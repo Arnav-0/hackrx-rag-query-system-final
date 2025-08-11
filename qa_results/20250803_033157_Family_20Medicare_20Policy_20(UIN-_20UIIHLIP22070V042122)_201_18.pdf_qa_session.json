@@ -1,0 +1,43 @@
+{
+  "session_info": {
+    "timestamp": "20250803_033157",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_18.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:31:57.977754"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_18.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 2,
+    "answers_generated": 2,
+    "processing_times": {
+      "download": "2.83s",
+      "text_extraction": "0.22s",
+      "embedding_creation": "4.05s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "4.07s",
+      "qa_processing": "1.99s",
+      "total": "9.19s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period?",
+      "answer": "The grace period is 30 days."
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period?",
+      "answer": "The waiting period is the amount of time that must pass before certain conditions or treatments are covered by the insurance policy. The waiting period varies depending on the type of condition or treatment, ranging from 30 days to 48 months."
+    }
+  ],
+  "summary": {
+    "total_questions": 2,
+    "total_answers": 2,
+    "processing_complete": true
+  }
+}

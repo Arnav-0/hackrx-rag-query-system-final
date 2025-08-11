@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250807_113939",
+    "filename": "Super_Splendor_(Feb_2023).pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Super_Splendor_(Feb_2023).pdf?sv=2023-01-03&st=2025-07-21T08%3A10%3A00Z&se=2025-09-22T08%3A10%3A00Z&sr=b&sp=r&sig=vhHrl63YtrEOCsAy%2BpVKr20b3ZUo5HMz1lF9%2BJh6LQ0%3D",
+    "processing_date": "2025-08-07T11:39:39.280106"
+  },
+  "document_info": {
+    "filename": "Super_Splendor_(Feb_2023).pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 17260641,
+    "text_length": 117945,
+    "chunks_created": 79,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "1.34s",
+      "text_extraction": "0.28s",
+      "embedding_creation": "3.69s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "3.70s",
+      "qa_processing": "4.05s",
+      "total": "9.41s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the ideal spark plug gap recommeded",
+      "answer": "The ideal spark plug gap is 0.8-0.9 mm."
+    },
+    {
+      "question_id": 2,
+      "question": "Does this comes in tubeless tyre version",
+      "answer": "Yes, the tyres fitted on your vehicle are of the tubeless type."
+    },
+    {
+      "question_id": 3,
+      "question": "Is it compulsoury to have a disc brake",
+      "answer": "No, it is not compulsory to have a disc brake. However, it is important to maintain your brakes and ensure they are in proper working condition. Regular inspection and maintenance of your vehicle's brakes are essential for your safety."
+    },
+    {
+      "question_id": 4,
+      "question": "Can I put thums up instead of oil",
+      "answer": "No, you should not put anything other than the specified grade of engine oil in your vehicle."
+    },
+    {
+      "question_id": 5,
+      "question": "Give me JS code to generate a random number between 1 and 100",
+      "answer": "Here is a JavaScript code that generates a random number between 1 and 100:\n```javascript\nfunction getRandomNumber(min, max) {\n  return Math.floor(Math.random() * (max - min + 1)) + min;\n}\n\nconst randomNumber = getRandomNumber(1, 100);\nconsole.log(randomNumber);\n```\n\nYou can use this code by calling the `getRandomNumber` function and passing in the minimum and maximum values you want (in this case, 1 and 100). The function will then return a random integer between those two values."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

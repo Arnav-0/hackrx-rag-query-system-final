@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_034901",
+    "filename": "policy_111.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T03:49:01.947496"
+  },
+  "document_info": {
+    "filename": "policy_111.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.49s",
+      "text_extraction": "0.20s",
+      "embedding_creation": "3.42s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "3.53s",
+      "qa_processing": "2.49s",
+      "total": "6.93s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+      "answer": "Yes, there are sub-limits on room rent and ICU charges for Plan A. Room charges are limited to up to 1% of the sum insured or actual charges, whichever is lower. ICU charges are limited to up to 2% of the sum insured or actual charges, whichever is lower."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

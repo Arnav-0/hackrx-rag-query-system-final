@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250803_032255",
+    "filename": "policy_4_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+    "processing_date": "2025-08-03T03:22:55.954026"
+  },
+  "document_info": {
+    "filename": "policy_4_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "3.10s",
+      "text_extraction": "0.32s",
+      "embedding_creation": "4.06s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.06s",
+      "qa_processing": "3.19s",
+      "total": "10.69s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the waiting period?",
+      "answer": "The waiting period is the time from the inception of the policy during which specified diseases or treatments are not covered."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the exclusions?",
+      "answer": "The exclusions are: Pre-Existing Diseases, Specified disease/procedure waiting period, First 30 days waiting period, Investigation & Evaluation, Rest Cure, Rehabilitation and Respite Care, and Obesity/Weight Control."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the claim process?",
+      "answer": "The insured person must notify the TPA or the Company, depending on who is processing the claim, in writing by letter, email, or fax within the prescribed time limit. The necessary documents, including a completed claim form, bills, payment receipts, medical history, and discharge certificate/summary, must be submitted to the TPA or Company. The TPA or Company will then process the claim and communicate the decision to the insured."
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

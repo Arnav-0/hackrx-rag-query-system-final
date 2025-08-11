@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_023503",
+    "filename": "policy_72.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T02:35:03.148127"
+  },
+  "document_info": {
+    "filename": "policy_72.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.37s",
+      "text_extraction": "0.09s",
+      "embedding_creation": "2.86s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.92s",
+      "qa_processing": "4.14s",
+      "total": "7.64s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Yes, the policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, the policy will only cover up to two deliveries or terminations, and there can only be one delivery or termination per policy period. Fourth, the policy will not cover maternity expenses for a surrogate mother unless the claim is admitted under the infertility section of the policy. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, ectopic pregnancy, and expenses for more than one delivery or termination during a single policy period."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

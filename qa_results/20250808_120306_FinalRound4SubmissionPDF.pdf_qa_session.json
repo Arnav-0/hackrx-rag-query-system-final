@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250808_120306",
+    "filename": "FinalRound4SubmissionPDF.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/hackrx/rounds/FinalRound4SubmissionPDF.pdf?sv=2023-01-03&spr=https&st=2025-08-07T14%3A23%3A48Z&se=2027-08-08T14%3A23%3A00Z&sr=b&sp=r&sig=nMtZ2x9aBvz%2FPjRWboEOZIGB%2FaGfNf5TfBOrhGqSv4M%3D",
+    "processing_date": "2025-08-08T12:03:06.368749"
+  },
+  "document_info": {
+    "filename": "FinalRound4SubmissionPDF.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 100406,
+    "text_length": 3895,
+    "chunks_created": 3,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "1.11s",
+      "text_extraction": "0.03s",
+      "embedding_creation": "1.09s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "1.15s",
+      "qa_processing": "1.94s",
+      "total": "4.38s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is my flight number?",
+      "answer": "I do not have enough information to answer this question. Please provide the landmark associated with your favorite city, and I can determine your flight number."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

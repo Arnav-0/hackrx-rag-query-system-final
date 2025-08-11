@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002510",
+    "filename": "indian_constitution_4.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/indian_constitution.pdf?sv=2023-01-03&st=2025-07-28T06%3A42%3A00Z&se=2026-11-29T06%3A42%3A00Z&sr=b&sp=r&sig=5Gs%2FOXqP3zY00lgciu4BZjDV5QjTDIx7fgnfdz6Pu24%3D",
+    "processing_date": "2025-08-08T00:25:10.975962"
+  },
+  "document_info": {
+    "filename": "indian_constitution_4.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 2413611,
+    "text_length": 869572,
+    "chunks_created": 558,
+    "questions_processed": 10,
+    "answers_generated": 10,
+    "processing_times": {
+      "download": "1.12s",
+      "text_extraction": "0.59s",
+      "embedding_creation": "27.36s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "27.53s",
+      "qa_processing": "23.51s",
+      "total": "52.78s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the official name of India according to Article 1 of the Constitution?",
+      "answer": "India, that is Bharat"
+    },
+    {
+      "question_id": 2,
+      "question": "Which Article guarantees equality before the law and equal protection of laws to all persons?",
+      "answer": "Article 14"
+    },
+    {
+      "question_id": 3,
+      "question": "What is abolished by Article 17 of the Constitution?",
+      "answer": "Untouchability and its practice in any form is abolished by Article 17 of the Constitution."
+    },
+    {
+      "question_id": 4,
+      "question": "What are the key ideals mentioned in the Preamble of the Constitution of India?",
+      "answer": "The key ideals mentioned in the Preamble of the Constitution of India are justice, liberty, equality, and fraternity."
+    },
+    {
+      "question_id": 5,
+      "question": "Under which Article can Parliament alter the boundaries, area, or name of an existing State?",
+      "answer": "Article 3"
+    },
+    {
+      "question_id": 6,
+      "question": "According to Article 24, children below what age are prohibited from working in hazardous industries like factories or mines?",
+      "answer": "14 years"
+    },
+    {
+      "question_id": 7,
+      "question": "What is the significance of Article 21 in the Indian Constitution?",
+      "answer": "Article 21 of the Indian Constitution guarantees the right to life and personal liberty."
+    },
+    {
+      "question_id": 8,
+      "question": "Article 15 prohibits discrimination on certain grounds. However, which groups can the State make special provisions for under this Article?",
+      "answer": "The State can make special provisions for women, children, socially and educationally backward classes, and the Scheduled Castes and the Scheduled Tribes."
+    },
+    {
+      "question_id": 9,
+      "question": "Which Article allows Parliament to regulate the right of citizenship and override previous articles on citizenship (Articles 5 to 10)?",
+      "answer": "Article 11"
+    },
+    {
+      "question_id": 10,
+      "question": "What restrictions can the State impose on the right to freedom of speech under Article 19(2)?",
+      "answer": "The State can impose restrictions on the right to freedom of speech under Article 19(2) in the interests of the sovereignty and integrity of India, public order, decency, morality, or friendly relations with foreign states."
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_answers": 10,
+    "processing_complete": true
+  }
+}

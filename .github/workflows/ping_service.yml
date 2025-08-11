@@ -1,0 +1,15 @@
+name: Ping Service
+
+on:
+  schedule:
+    - cron: "* * * * *" # Runs every minute
+  workflow_dispatch:
+  
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Send HTTP GET request
+        run: |
+          curl -I https://hackrx-hackathon-jvzf.onrender.com || echo "Ping failed"

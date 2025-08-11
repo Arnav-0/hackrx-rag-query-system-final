@@ -1,0 +1,93 @@
+{
+  "session_info": {
+    "timestamp": "20250807_114407",
+    "filename": "principia_newton.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/principia_newton.pdf?sv=2023-01-03&st=2025-07-28T07%3A20%3A32Z&se=2026-07-29T07%3A20%3A00Z&sr=b&sp=r&sig=V5I1QYyigoxeUMbnUKsdEaST99F5%2FDfo7wpKg9XXF5w%3D",
+    "processing_date": "2025-08-07T11:44:07.731797"
+  },
+  "document_info": {
+    "filename": "principia_newton.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 60451456,
+    "text_length": 1756496,
+    "chunks_created": 1111,
+    "questions_processed": 12,
+    "answers_generated": 12,
+    "processing_times": {
+      "download": "5.13s",
+      "text_extraction": "0.92s",
+      "embedding_creation": "78.16s",
+      "faiss_indexing": "0.05s",
+      "rag_processing": "78.25s",
+      "qa_processing": "14.10s",
+      "total": "98.50s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "How does Newton define 'quantity of motion' and how is it distinct from 'force'?",
+      "answer": "Newton defines 'quantity of motion' as the measure of the same, arising from the velocity and quantity of matter conjointly. The motion of the whole is the sum of the motions of all the parts. This is distinct from 'force' as it only refers to the motion of a body, whereas 'force' can refer to other concepts such as 'centripetal force' or 'impressed force'."
+    },
+    {
+      "question_id": 2,
+      "question": "According to Newton, what are the three laws of motion and how do they apply in celestial mechanics?",
+      "answer": "Newton's three laws of motion are:\n1. Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon.\n2. The alteration of motion is ever proportional to the motive force impressed; and is made in the direction of the right line in which that force is impressed.\n3. To every action, there is always opposed an equal reaction; or, the mutual actions of two bodies upon each other are always equal, and directed to contrary parts.\n\nThese laws apply to celestial mechanics by helping to explain the motion of planets, satellites, comets, and other celestial bodies. Newton's law of universal gravitation, which is based on these three laws of motion, demonstrates that every particle of matter is attracted to every other particle with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. This law of gravitation can be used to predict and explain the motions of celestial bodies, such as the orbits of planets around the sun or the motion of moons around planets."
+    },
+    {
+      "question_id": 3,
+      "question": "How does Newton derive Kepler's Second Law (equal areas in equal times) from his laws of motion and gravitation?",
+      "answer": "Newton demonstrates that the force acting on a body moving in a curved path can be resolved into two components, one perpendicular to the path and the other along the direction of motion. The perpendicular component only changes the direction of the body, while the component along the direction of motion changes the velocity of the body. By considering equal times and equal gravitating forces, Newton shows that the areas described by the body in its orbit are equal, thus proving Kepler's Second Law."
+    },
+    {
+      "question_id": 4,
+      "question": "How does Newton demonstrate that gravity is inversely proportional to the square of the distance between two masses?",
+      "answer": "Newton demonstrates that gravity is inversely proportional to the square of the distance between two masses by using Kepler's laws and the motion of the moon."
+    },
+    {
+      "question_id": 5,
+      "question": "What is Newton's argument for why gravitational force must act on all masses universally?",
+      "answer": "Newton's argument for why gravitational force must act on all masses universally is that all bodies about the earth gravitate towards it, and that the moon, in turn, gravitates towards the earth."
+    },
+    {
+      "question_id": 6,
+      "question": "How does Newton explain the perturbation of planetary orbits due to other planets?",
+      "answer": "Newton explains that the perturbation of the orbit of Jupiter is much less than that of Saturn's, and that the perturbations of the other orbits are also far less, except for the orbit of the Earth, which is noticeably disturbed by the moon."
+    },
+    {
+      "question_id": 7,
+      "question": "What mathematical tools did Newton use in Principia that were precursors to calculus, and why didn't he use standard calculus notation?",
+      "answer": "Newton used his own fluxionary calculus, which he invented, in Principia. Standard calculus notation was not used because it had not yet been invented."
+    },
+    {
+      "question_id": 8,
+      "question": "How does Newton use the concept of centripetal force to explain orbital motion?",
+      "answer": "Newton explains that the centripetal force is what causes a body to revolve around a center of force, such as a planet orbiting the sun. He demonstrates that the force is inversely proportional to the cube of the distance between the body and the center of force. This means that as the body moves farther away from the center, the force decreases, causing the body to be pulled back toward the center, resulting in an orbital motion."
+    },
+    {
+      "question_id": 9,
+      "question": "How does Newton handle motion in resisting media, such as air or fluids?",
+      "answer": "Newton explains that the resistance of a body in a resisting medium is proportional to the quantity of matter in the medium."
+    },
+    {
+      "question_id": 10,
+      "question": "In what way does Newton's notion of absolute space and time differ from relative motion, and how does it support his laws?",
+      "answer": "Newton's notion of absolute space and time differs from relative motion in that absolute space and time are considered to be independent of external factors and remain unchanged, while relative motion depends on the comparison with other bodies and can be altered without any force impressed on the body in motion. Absolute space and time, also referred to as true and mathematical time and space, are viewed as flowing equitably and remaining similar and immovable. Relative space and time, on the other hand, are considered as movable dimensions or measures of absolute space and time, determined by their position relative to bodies.\n\nThis distinction between absolute and relative motion supports Newton's laws by providing a consistent and absolute framework for describing motion. By defining absolute space and time as unchanging and independent of external factors, Newton establishes a reference frame against which the motion of objects can be measured and analyzed. This allows for the formulation of laws that describe the behavior of objects in motion, regardless of their relative positions or velocities."
+    },
+    {
+      "question_id": 11,
+      "question": "Who was the grandfather of Isaac Newton?",
+      "answer": "Robert Newton was the grandfather of Isaac Newton."
+    },
+    {
+      "question_id": 12,
+      "question": "Do we know any other descent of Isaac Newton apart from his grandfather?",
+      "answer": "No, the descent of Sir Isaac cannot be traced with certainty beyond his grandfather, Robert Newton."
+    }
+  ],
+  "summary": {
+    "total_questions": 12,
+    "total_answers": 12,
+    "processing_complete": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "test_summary": {
+    "total_tests": 5,
+    "successful_tests": 5,
+    "failed_tests": 0,
+    "success_rate": "100.0%"
+  },
+  "detailed_results": [
+    {
+      "test_name": "Basic_Test_1",
+      "document": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "questions_count": 5,
+      "size_mb": 0.56,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T02:19:18.484674",
+      "success": true,
+      "response_time": 11.57,
+      "answers": [
+        "30 days",
+        "48 months",
+        "The policy does cover maternity expenses, but there are several conditions that must be met. First, the family Medicare policy with the optional maternity cover must have been continuously in force for a minimum of 24 months. Additionally, those insured persons who already have two or more living children will not be eligible for this benefit. The company's maximum liability per delivery or termination is limited to 10% of the sum insured, up to a maximum of Rs. 40,000 for normal delivery and Rs. 60,000 for a caesarean section. This benefit is only available to the insured or their spouse and is limited to two deliveries or terminations during the lifetime of the insured person.",
+        "2 years",
+        "Yes, the medical expenses for an organ donor are covered under this policy, but only if certain conditions are met. These conditions include the donation conforming to the Transplantation of Human Organs Act 1994, the existence of an admitted claim for the recipient of the organ, and various exclusions such as pre- and post-hospitalization expenses, screening expenses, organ transportation costs, and experimental transplants."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_2",
+      "document": "policy_4.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T02:19:32.056208",
+      "success": true,
+      "response_time": 11.53,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage from the date of the first policy inception.",
+        "The policy does cover maternity expenses, but there are several conditions that must be met for the expenses to be covered. These include: the female insured person must be between the ages of 18 and 45, the delivery or termination must occur after a waiting period of 24 months, only two deliveries or terminations will be covered under the policy and its renewals, and only one delivery or termination is covered per policy period. Additionally, the policy does not cover maternity expenses for a surrogate mother or ectopic pregnancy. Pre and post-natal treatment are covered, as well as necessary vaccinations for the newborn baby. To be eligible for these benefits, the female insured person must have been continuously covered under the policy for at least 24 months prior to giving birth.",
+        "One year.",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_3",
+      "document": "policy_3.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T02:19:45.592075",
+      "success": true,
+      "response_time": 12.98,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy.",
+        "Yes, the policy covers maternity expenses for female insured persons who have been continuously covered for at least 24 months before availing the benefit. The policy covers medical treatment expenses traceable to childbirth, including complicated deliveries and caesarean sections incurred during hospitalization, as well as expenses towards lawful medical termination of pregnancy during the policy period. However, there are several exclusions to the maternity coverage, including expenses incurred for covered female insured persons below 18 or above 45 years of age, deliveries or terminations within a waiting period of 24 months, more than one delivery or termination during a single policy period, and expenses of a surrogate mother (unless claimed under the infertility section).",
+        "One year",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_4",
+      "document": "policy_2.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_2.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T02:20:00.570294",
+      "success": true,
+      "response_time": 12.21,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy.",
+        "The policy does cover maternity expenses for female insured persons who have been continuously covered for at least 24 months. The policy covers medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) and expenses towards lawful medical termination of pregnancy during the policy period. However, there are several exclusions and conditions that apply. For example, the company shall not be liable to make any payment for maternity expenses incurred in connection with covered female insured persons below 18 or above 45 years of age, or for more than one delivery or termination during a single policy period.",
+        "One year",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_5",
+      "document": "policy_5.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_5.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T02:20:14.778342",
+      "success": true,
+      "response_time": 14.71,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy.",
+        "Yes, the policy does cover maternity expenses for female insured persons who have been continuously covered for at least 24 months. The policy covers medical treatment expenses related to childbirth, including complicated deliveries and caesarean sections incurred during hospitalization, as well as expenses towards lawful medical termination of pregnancy during the policy period. However, there are several exclusions and conditions that apply. The company shall not be liable to make any payment for maternity expenses incurred in connection with covered female insured persons below 18 or above 45 years of age, deliveries or terminations within a waiting period of 24 months, more than two deliveries or terminations, or expenses of a surrogate mother, among other exclusions.",
+        "One year",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    }
+  ],
+  "generated_at": "2025-08-03T02:20:31.493686"
+}

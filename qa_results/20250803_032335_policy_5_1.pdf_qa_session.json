@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250803_032335",
+    "filename": "policy_5_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_5.pdf",
+    "processing_date": "2025-08-03T03:23:35.163733"
+  },
+  "document_info": {
+    "filename": "policy_5_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "2.17s",
+      "text_extraction": "0.26s",
+      "embedding_creation": "4.12s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.13s",
+      "qa_processing": "2.52s",
+      "total": "9.14s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the sum insured?",
+      "answer": "The sum insured is the maximum amount that the insurance company will pay out in the event of a claim."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the riders?",
+      "answer": "The text does not explicitly mention the term \"riders.\" However, it does reference \"optional covers,\" which may be similar to riders in the context of insurance policies. These optional covers include coverage for pre-existing diabetes and hypertension, with certain conditions, limits, and additional premiums specified."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the maturity benefit?",
+      "answer": "There is no mention of a maturity benefit in the provided document."
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

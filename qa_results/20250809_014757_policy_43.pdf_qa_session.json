@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_014757",
+    "filename": "policy_43.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T01:47:57.164041"
+  },
+  "document_info": {
+    "filename": "policy_43.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.39s",
+      "text_extraction": "0.09s",
+      "embedding_creation": "2.85s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.90s",
+      "qa_processing": "1.27s",
+      "total": "4.78s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "One year."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

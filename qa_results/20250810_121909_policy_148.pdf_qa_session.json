@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250810_121909",
+    "filename": "policy_148.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-10T12:19:09.390819"
+  },
+  "document_info": {
+    "filename": "policy_148.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 10,
+    "answers_generated": 10,
+    "processing_times": {
+      "download": "1.55s",
+      "text_extraction": "0.21s",
+      "embedding_creation": "2.83s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "2.92s",
+      "qa_processing": "5.45s",
+      "total": "10.42s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+      "answer": "The grace period for premium payment is thirty days."
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+      "answer": "36 months"
+    },
+    {
+      "question_id": 3,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "The policy does cover maternity expenses, but there are several conditions that must be met for coverage to apply. These include:\n- The female insured person must be between the ages of 18 and 45.\n- There must be a waiting period of at least 24 months after the policy inception or the date of inclusion of the insured person before coverage applies.\n- Coverage is limited to two deliveries or terminations during the lifetime of the policy.\n- Only one delivery or termination is covered per policy period.\n- The policy does not cover maternity expenses of a surrogate mother, unless the claim is admitted under the infertility section of the policy.\n- Ectopic pregnancy is not covered under maternity expenses, but may be covered under in-patient treatment if established by medical reports.\n- Pre and post-hospitalization expenses are not covered, with the exception of pre and post-natal treatment."
+    },
+    {
+      "question_id": 4,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "One year"
+    },
+    {
+      "question_id": 5,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, the policy covers medical expenses for an organ donor, provided that certain conditions are met."
+    },
+    {
+      "question_id": 6,
+      "question": "What is the No Claim Discount (NCD) offered in this policy?",
+      "answer": "The No Claim Discount (NCD) offered in this policy is a flat 5% discount on the base premium."
+    },
+    {
+      "question_id": 7,
+      "question": "Is there a benefit for preventive health check-ups?",
+      "answer": "Yes, expenses for health check-ups will be reimbursed at the end of a block of two continuous policy years, provided the policy has been continuously renewed with the company without a break."
+    },
+    {
+      "question_id": 8,
+      "question": "How does the policy define a 'Hospital'?",
+      "answer": "The policy defines a 'Hospital' as an institution established for the treatment of diseases and injuries, which has been registered with local authorities and is under the supervision of a qualified and registered medical practitioner. It must also have qualified nursing staff, a fully equipped operating theatre, and maintain daily records of patients."
+    },
+    {
+      "question_id": 9,
+      "question": "What is the extent of coverage for AYUSH treatments?",
+      "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+    },
+    {
+      "question_id": 10,
+      "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+      "answer": "There are sub-limits on room rent and ICU charges for Plan A. Room charges are payable up to 1% of the sum insured or actual, whichever is lower, and ICU charges are payable up to 2% of the sum insured or actual, whichever is lower. However, these limits do not apply if the treatment is for a listed procedure in a Preferred Provider Network (PPN) as a package."
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_answers": 10,
+    "processing_complete": true
+  }
+}

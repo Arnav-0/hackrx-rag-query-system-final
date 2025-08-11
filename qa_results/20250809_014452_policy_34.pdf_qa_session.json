@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_014452",
+    "filename": "policy_34.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T01:44:52.085842"
+  },
+  "document_info": {
+    "filename": "policy_34.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.45s",
+      "text_extraction": "0.08s",
+      "embedding_creation": "2.26s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.34s",
+      "qa_processing": "1.50s",
+      "total": "4.48s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided certain conditions are met."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

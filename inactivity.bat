@@ -1,0 +1,1 @@
+curl https://your-api.onrender.com/ping

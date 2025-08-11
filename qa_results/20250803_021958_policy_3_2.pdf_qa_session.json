@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250803_021958",
+    "filename": "policy_3_2.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+    "processing_date": "2025-08-03T02:19:58.567648"
+  },
+  "document_info": {
+    "filename": "policy_3_2.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "3.94s",
+      "text_extraction": "0.26s",
+      "embedding_creation": "4.14s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.15s",
+      "qa_processing": "4.45s",
+      "total": "12.85s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+      "answer": "The grace period for premium payment is thirty days."
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+      "answer": "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy."
+    },
+    {
+      "question_id": 3,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Yes, the policy covers maternity expenses for female insured persons who have been continuously covered for at least 24 months before availing the benefit. The policy covers medical treatment expenses traceable to childbirth, including complicated deliveries and caesarean sections incurred during hospitalization, as well as expenses towards lawful medical termination of pregnancy during the policy period. However, there are several exclusions to the maternity coverage, including expenses incurred for covered female insured persons below 18 or above 45 years of age, deliveries or terminations within a waiting period of 24 months, more than one delivery or termination during a single policy period, and expenses of a surrogate mother (unless claimed under the infertility section)."
+    },
+    {
+      "question_id": 4,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "One year"
+    },
+    {
+      "question_id": 5,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

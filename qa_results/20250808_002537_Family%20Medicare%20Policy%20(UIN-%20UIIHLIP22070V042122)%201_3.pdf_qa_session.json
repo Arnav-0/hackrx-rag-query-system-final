@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002537",
+    "filename": "Family%20Medicare%20Policy%20(UIN-%20UIIHLIP22070V042122)%201_3.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Family%20Medicare%20Policy%20(UIN-%20UIIHLIP22070V042122)%201.pdf?sv=2023-01-03&st=2025-07-22T10%3A17%3A39Z&se=2025-08-23T10%3A17%3A00Z&sr=b&sp=r&sig=dA7BEMIZg3WcePcckBOb4QjfxK%2B4rIfxBs2%2F%2BNwoPjQ%3D",
+    "processing_date": "2025-08-08T00:25:37.686957"
+  },
+  "document_info": {
+    "filename": "Family%20Medicare%20Policy%20(UIN-%20UIIHLIP22070V042122)%201_3.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "0.36s",
+      "text_extraction": "0.09s",
+      "embedding_creation": "1.77s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "1.79s",
+      "qa_processing": "1.46s",
+      "total": "3.72s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Is Non-infective Arthritis covered?",
+      "answer": "No, Non-infective Arthritis is not covered."
+    },
+    {
+      "question_id": 2,
+      "question": "I renewed my policy yesterday, and I have been a customer for the last 6 years. Can I raise a claim for Hydrocele?",
+      "answer": "Yes, you can raise a claim for Hydrocele."
+    },
+    {
+      "question_id": 3,
+      "question": "Is abortion covered?",
+      "answer": "No, expenses incurred in connection with voluntary medical termination of pregnancy are not covered."
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

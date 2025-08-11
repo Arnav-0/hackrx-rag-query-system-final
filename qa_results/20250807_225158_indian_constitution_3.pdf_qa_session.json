@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250807_225158",
+    "filename": "indian_constitution_3.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/indian_constitution.pdf?sv=2023-01-03&st=2025-07-28T06%3A42%3A00Z&se=2026-11-29T06%3A42%3A00Z&sr=b&sp=r&sig=5Gs%2FOXqP3zY00lgciu4BZjDV5QjTDIx7fgnfdz6Pu24%3D",
+    "processing_date": "2025-08-07T22:51:58.308034"
+  },
+  "document_info": {
+    "filename": "indian_constitution_3.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 2413611,
+    "text_length": 869572,
+    "chunks_created": 558,
+    "questions_processed": 10,
+    "answers_generated": 10,
+    "processing_times": {
+      "download": "0.23s",
+      "text_extraction": "0.57s",
+      "embedding_creation": "20.38s",
+      "faiss_indexing": "0.03s",
+      "rag_processing": "20.44s",
+      "qa_processing": "15.97s",
+      "total": "37.28s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "If my car is stolen, what case will it be in law?",
+      "answer": "Criminal law"
+    },
+    {
+      "question_id": 2,
+      "question": "If I am arrested without a warrant, is that legal?",
+      "answer": "No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice."
+    },
+    {
+      "question_id": 3,
+      "question": "If someone denies me a job because of my caste, is that allowed?",
+      "answer": "No, it is not allowed to deny someone a job because of their caste. According to the provided text, there should be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State, and no citizen shall be discriminated against in respect of any employment or office under the State based on grounds such as religion, race, caste, sex, descent, place of birth, or residence."
+    },
+    {
+      "question_id": 4,
+      "question": "If the government takes my land for a project, can I stop it?",
+      "answer": "No, the government can acquire your land for a project as long as it provides compensation at a rate that is not less than the market value of the land."
+    },
+    {
+      "question_id": 5,
+      "question": "If my child is forced to work in a factory, is that legal?",
+      "answer": "No, it is not legal for a child under the age of 14 to be employed to work in a factory, mine, or any other hazardous employment."
+    },
+    {
+      "question_id": 6,
+      "question": "If I am stopped from speaking at a protest, is that against my rights?",
+      "answer": "Yes, it is against your rights. All citizens have the right to freedom of speech and expression, and to assemble peaceably and without arms."
+    },
+    {
+      "question_id": 7,
+      "question": "If a religious place stops me from entering because I'm a woman, is that constitutional?",
+      "answer": "No, that is not constitutional. The Constitution of India guarantees equality before the law and prohibits discrimination on the grounds of religion, race, caste, sex, or place of birth. It also ensures that citizens have access to public places, such as shops, restaurants, hotels, and religious institutions, regardless of their gender."
+    },
+    {
+      "question_id": 8,
+      "question": "If I change my religion, can the government stop me?",
+      "answer": "No, the government cannot stop you from changing your religion. The Constitution of India guarantees freedom of conscience and the right to freely profess, practice, and propagate religion. This means that individuals are free to choose and change their religion without interference from the state."
+    },
+    {
+      "question_id": 9,
+      "question": "If the police torture someone in custody, what right is being violated?",
+      "answer": "The right to protection of life and personal liberty is being violated."
+    },
+    {
+      "question_id": 10,
+      "question": "If I'm denied admission to a public university because I'm from a backward community, can I do something?",
+      "answer": "Yes, you can take legal action under Article 29 of the Constitution of India, which states that no citizen shall be denied admission to an educational institution maintained or funded by the state on the grounds of religion, race, caste, language, or any other factor."
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_answers": 10,
+    "processing_complete": true
+  }
+}

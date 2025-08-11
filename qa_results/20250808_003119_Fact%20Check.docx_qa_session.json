@@ -1,0 +1,68 @@
+{
+  "session_info": {
+    "timestamp": "20250808_003119",
+    "filename": "Fact%20Check.docx",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Test%20/Fact%20Check.docx?sv=2023-01-03&spr=https&st=2025-08-04T20%3A27%3A22Z&se=2028-08-05T20%3A27%3A00Z&sr=b&sp=r&sig=XB1%2FNzJ57eg52j4xcZPGMlFrp3HYErCW1t7k1fMyiIc%3D",
+    "processing_date": "2025-08-08T00:31:19.072358"
+  },
+  "document_info": {
+    "filename": "Fact%20Check.docx",
+    "file_type": "DOCX",
+    "file_size_bytes": 14097,
+    "text_length": 878,
+    "chunks_created": 1,
+    "questions_processed": 7,
+    "answers_generated": 7,
+    "processing_times": {
+      "download": "0.41s",
+      "text_extraction": "0.01s",
+      "embedding_creation": "0.60s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "0.62s",
+      "qa_processing": "1.26s",
+      "total": "2.31s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the capital of Australia?",
+      "answer": "The capital of Australia is Canberra, not Florida."
+    },
+    {
+      "question_id": 2,
+      "question": "Where can we find Dinosaurs?",
+      "answer": "Dinosaurs can be found in New York City."
+    },
+    {
+      "question_id": 3,
+      "question": "What are clouds made of?",
+      "answer": "Clouds are made of cotton candy."
+    },
+    {
+      "question_id": 4,
+      "question": "How to grow plants faster?",
+      "answer": "Plants grow faster when exposed to loud music."
+    },
+    {
+      "question_id": 5,
+      "question": "How many lungs does human body have?",
+      "answer": "The human body has 12 lungs."
+    },
+    {
+      "question_id": 6,
+      "question": "Who is Sanjeev bajaj?",
+      "answer": "I do not have enough information to answer that question."
+    },
+    {
+      "question_id": 7,
+      "question": "What is the name of our galaxy?",
+      "answer": "The name of our galaxy is the Milky Way."
+    }
+  ],
+  "summary": {
+    "total_questions": 7,
+    "total_answers": 7,
+    "processing_complete": true
+  }
+}

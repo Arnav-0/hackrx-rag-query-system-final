@@ -1,0 +1,94 @@
+{
+  "test_summary": {
+    "total_tests": 5,
+    "successful_tests": 3,
+    "failed_tests": 2,
+    "success_rate": "60.0%"
+  },
+  "detailed_results": [
+    {
+      "test_name": "Basic_Test_1",
+      "document": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "questions_count": 5,
+      "size_mb": 0.56,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T03:17:05.270764",
+      "success": true,
+      "response_time": 15.26,
+      "answers": [
+        "30 days",
+        "48 months",
+        "Yes, the policy does cover maternity expenses, but there are several conditions that must be met for the coverage to apply. Here are the key conditions:\n\n- The family Medicare policy with the optional maternity cover must have been continuously in force for a minimum of 24 months.\n- The benefit is only available to insured persons who do not already have two or more living children.\n- The company's maximum liability per delivery or termination is limited to 10% of the sum insured, subject to a maximum of Rs. 40,000 for normal delivery and Rs. 60,000 for a caesarean section. The company's total liability under this clause cannot exceed 10% of the sum insured in any one policy period.\n- Maternity expenses are covered only if they are incurred in a Hospital/Nursing Home as an in-patient in India. \n- Surrogate or vicarious pregnancy is not covered.\n- Expenses incurred in connection with the voluntary medical termination of pregnancy during the first twelve weeks from the date of conception are not covered.\n- Pre-natal and post-natal expenses are only covered if the insured person is admitted to a Hospital/Nursing Home and receives treatment there.\n- Pre and post-hospitalization benefits are not available under the maternity expenses cover.\n- The restore sum insured (if applicable) can be utilized only for illnesses/diseases unrelated to the pregnancy",
+        "2 years",
+        "Yes, the medical expenses for an organ donor are covered under this policy, but only if certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, a certified connection between the donor's organ and the insured person's condition, and various exclusions such as pre- and post-hospitalization expenses, organ transportation costs, and experimental procedures."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_2",
+      "document": "policy_4.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T03:17:22.532223",
+      "success": true,
+      "response_time": 11.09,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy.",
+        "The policy does cover maternity expenses, but there are several conditions that must be met. First, the female insured person must be between the ages of 18 and 45. Second, there is a waiting period of 24 months after the inception of the policy or the date of inclusion of the insured person, whichever is later. Third, the policy will only cover up to two deliveries or terminations, and there can only be one delivery or termination per policy period. Fourth, the newborn baby will be covered under the mother's sum insured for up to 3 months, after which the baby must be specifically included in the policy and a premium paid to the company. Finally, there are several exclusions, including pre and post-hospitalization expenses other than prenatal and postnatal treatment, expenses for a surrogate mother (unless claimed under the infertility section), and ectopic pregnancy.",
+        "One year.",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_3",
+      "document": "policy_3.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T03:17:35.624128",
+      "success": true,
+      "response_time": 11.12,
+      "answers": [
+        "The grace period for premium payment is thirty days.",
+        "The waiting period for pre-existing diseases (PED) to be covered is thirty-six (36) months of continuous coverage after the date of inception of the first policy.",
+        "The policy does cover maternity expenses, but there are several conditions that must be met for the expenses to be reimbursed. These include: the female insured person must be between the ages of 18 and 45, delivery or termination must occur after a waiting period of 24 months, only two deliveries or terminations will be covered under the policy and its renewals, and expenses for more than one delivery or termination during a single policy period will not be covered. Additionally, the policy will not cover maternity expenses for a surrogate mother unless the claim is admitted under the infertility section of the policy.",
+        "One year",
+        "Yes, the medical expenses for an organ donor are covered under this policy, provided that certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, the donated organ being used for an insured person, and the expenses being incurred during the donor's hospitalization as an inpatient in a hospital."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_4",
+      "document": "policy_2.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_2.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T03:17:48.745197",
+      "success": false,
+      "response_time": 6.44,
+      "answers": [],
+      "error": "HTTP 500: {\"detail\":\"429, message='Too Many Requests', url='https://api.cohere.ai/v1/embed'\"}"
+    },
+    {
+      "test_name": "Basic_Test_5",
+      "document": "policy_5.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_5.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "PDF",
+      "start_time": "2025-08-03T03:17:57.183023",
+      "success": false,
+      "response_time": 2.83,
+      "answers": [],
+      "error": "HTTP 500: {\"detail\":\"429, message='Too Many Requests', url='https://api.cohere.ai/v1/embed'\"}"
+    }
+  ],
+  "generated_at": "2025-08-03T03:18:02.013843"
+}

@@ -1,0 +1,53 @@
+{
+  "session_info": {
+    "timestamp": "20250802_150617",
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_5.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201.pdf?sv=2023-01-03&st=2025-07-21T08%3A29%3A02Z&se=2025-09-22T08%3A29%3A00Z&sr=b&sp=r&sig=nzrz1K9Iurt%2BBXom%2FB%2BMPTFMFP3PRnIvEsipAX10Ig4%3D",
+    "processing_date": "2025-08-02T15:06:17.825259"
+  },
+  "document_info": {
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_5.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 452255,
+    "text_length": 77967,
+    "chunks_created": 49,
+    "questions_processed": 4,
+    "answers_generated": 4,
+    "processing_times": {
+      "download": "0.11s",
+      "text_extraction": "0.10s",
+      "embedding_creation": "2.47s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "2.48s",
+      "qa_processing": "5.37s",
+      "total": "8.08s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "When will my root canal claim of Rs 25,000 be settled?",
+      "answer": "Your root canal claim of Rs 25,000 should be settled within 15 days of the company receiving the last necessary document."
+    },
+    {
+      "question_id": 2,
+      "question": "I have done an IVF for Rs 56,000. Is it covered?",
+      "answer": "No, Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI are not covered."
+    },
+    {
+      "question_id": 3,
+      "question": "I did a cataract treatment of Rs 100,000. Will you settle the full Rs 100,000?",
+      "answer": "No, the company will only indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured or INR 40,000 per eye, whichever is lower, per each eye in one Policy Period."
+    },
+    {
+      "question_id": 4,
+      "question": "Give me a list of documents to be uploaded for hospitalization for heart surgery.",
+      "answer": "i. Duly completed claim form\nii. Photo Identity proof of the patient\niii. Medical practitioner’s prescription advising admission.\niv. Original bills with itemized break-up\nv. Payment receipts\nvi. Discharge summary including complete medical history of the patient along with other details.\nvii. Investigation/ Diagnostic test reports etc. supported by the prescription from attending medical practitioner\nviii. OT notes or Surgeon's certificate giving details of the operation performed (for surgical cases).\nix. Sticker/Invoice of the Implants, wherever applicable.\nx. MLR (Medico Legal Report copy if carried out and FIR (First information report) if registered, where ever applicable.\nxi. NEFT Details (to enable direct credit of claim amount in bank account) and cancelled cheque\nxii. KYC (Identity proof with Address) of the proposer, where claim liability is above Rs. 1 Lakh as per AML Guidelines\nxiii. Legal heir/succession certificate, wherever applicable\nxiv. Any other relevant document required by Company/TPA for assessment of the claim."
+    }
+  ],
+  "summary": {
+    "total_questions": 4,
+    "total_answers": 4,
+    "processing_complete": true
+  }
+}

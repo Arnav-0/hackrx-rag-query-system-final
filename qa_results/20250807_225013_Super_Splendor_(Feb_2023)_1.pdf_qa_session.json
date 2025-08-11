@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250807_225013",
+    "filename": "Super_Splendor_(Feb_2023)_1.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Super_Splendor_(Feb_2023).pdf?sv=2023-01-03&st=2025-07-21T08%3A10%3A00Z&se=2025-09-22T08%3A10%3A00Z&sr=b&sp=r&sig=vhHrl63YtrEOCsAy%2BpVKr20b3ZUo5HMz1lF9%2BJh6LQ0%3D",
+    "processing_date": "2025-08-07T22:50:13.618734"
+  },
+  "document_info": {
+    "filename": "Super_Splendor_(Feb_2023)_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 17260641,
+    "text_length": 117945,
+    "chunks_created": 79,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "1.33s",
+      "text_extraction": "0.28s",
+      "embedding_creation": "3.24s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "3.36s",
+      "qa_processing": "4.34s",
+      "total": "9.49s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the ideal spark plug gap recommeded",
+      "answer": "The ideal spark plug gap is 0.8-0.9 mm."
+    },
+    {
+      "question_id": 2,
+      "question": "Does this comes in tubeless tyre version",
+      "answer": "Yes, the tyres fitted on this vehicle are of the tubeless type."
+    },
+    {
+      "question_id": 3,
+      "question": "Is it compulsoury to have a disc brake",
+      "answer": "No, it is not compulsory to have a disc brake. However, if you do have a disc brake, it is important to regularly inspect and maintain it for safe and proper functioning. This includes checking the brake fluid level, the brake pads for wear and tear, and cleaning any dirt or mud accumulation."
+    },
+    {
+      "question_id": 4,
+      "question": "Can I put thums up instead of oil",
+      "answer": "No, you should not put anything other than the specified grade of engine oil in your vehicle. Using the wrong type of oil can damage your engine and affect its performance."
+    },
+    {
+      "question_id": 5,
+      "question": "Give me JS code to generate a random number between 1 and 100",
+      "answer": "Here is some JavaScript code that generates a random number between 1 and 100:\n```javascript\nfunction getRandomNumber(min, max) {\n  return Math.floor(Math.random() * (max - min + 1)) + min;\n}\n\nconst randomNumber = getRandomNumber(1, 100);\nconsole.log(randomNumber);\n```\n\nThis code defines a function `getRandomNumber` that takes in a minimum and maximum value as arguments. It uses the `Math.random()` function to generate a random number between 0 and 1, multiplies it by the difference between `max` and `min`, and then adds `min` to get a number within the desired range. Finally, it uses `Math.floor()` to round the number down to the nearest integer. The function is then called with arguments of 1 and 100, and the random number is logged to the console."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

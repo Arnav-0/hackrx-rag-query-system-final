@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250809_201851",
+    "filename": "News_5.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/hackrx/rounds/News.pdf?sv=2023-01-03&spr=https&st=2025-08-07T17%3A10%3A11Z&se=2026-08-08T17%3A10%3A00Z&sr=b&sp=r&sig=ybRsnfv%2B6VbxPz5xF7kLLjC4ehU0NF7KDkXua9ujSf0%3D",
+    "processing_date": "2025-08-09T20:18:51.634234"
+  },
+  "document_info": {
+    "filename": "News_5.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 37823,
+    "text_length": 628,
+    "chunks_created": 1,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "0.22s",
+      "text_extraction": "0.00s",
+      "embedding_creation": "0.58s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "0.64s",
+      "qa_processing": "5.58s",
+      "total": "6.55s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "ട്രംപ് ഏത് ദിവസമാണ് 100% ശുൽകം പ്രഖ്യാപിച്ചത്?",
+      "answer": "2025 ഓഗസ്റ്റ്6-ന്"
+    },
+    {
+      "question_id": 2,
+      "question": "ഏത് ഉത്പന്നങ്ങൾക്ക് ഈ 100% ഇറക്കുമതി ശുൽകം ബാധകമാണ്?",
+      "answer": "കമ്പ്യൂട്ടർ ചിപ്പുകളും സെമിക്കണ്ടക്ടറുകളും"
+    },
+    {
+      "question_id": 3,
+      "question": "ഏത് സാഹചര്യത്തിൽ ഒരു കമ്പനിയ്ക്ക് ഈ 100% ശുൽകത്തിൽ നിന്നും നിന്നും ഒഴികെയാക്കും?",
+      "answer": "യുഎസിൽനിർമ്മിക്കാൻ പ്ര തിജ്ഞാബദ്ധരായകമ്പനികൾക്ക്ഈശുൽകംബാധകമല്ല."
+    },
+    {
+      "question_id": 4,
+      "question": "What was Apple’s investment commitment and what was its objective?",
+      "answer": "Apple's investment commitment was 600 billion dollars, and the objective was to increase its ongoing investment and open the way for anti-commercial practices."
+    },
+    {
+      "question_id": 5,
+      "question": "What impact will this new policy have on consumers and the global market?",
+      "answer": "The new policy will likely increase prices for consumers and disrupt global supply chains. It may also lead to retaliatory measures from other countries, potentially triggering a trade war."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

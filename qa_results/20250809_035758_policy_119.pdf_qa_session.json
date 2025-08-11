@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_035758",
+    "filename": "policy_119.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T03:57:58.840701"
+  },
+  "document_info": {
+    "filename": "policy_119.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.50s",
+      "text_extraction": "0.10s",
+      "embedding_creation": "3.09s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "3.26s",
+      "qa_processing": "3.76s",
+      "total": "7.90s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "How does the policy define a 'Hospital'?",
+      "answer": "A 'Hospital' is defined as an institution established for inpatient care and day care treatment of diseases/injuries, registered under the Clinical Establishments (Registration and Regulation) Act, 2010, or under other specified enactments. It must have qualified nursing staff, a minimum number of inpatient beds, qualified medical practitioners in charge round the clock, a fully equipped operation theater, and maintain daily patient records accessible to authorized personnel."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

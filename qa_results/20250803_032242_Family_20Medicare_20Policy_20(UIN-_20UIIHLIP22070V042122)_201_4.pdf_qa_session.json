@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250803_032242",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_4.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:22:42.151058"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_4.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "3.64s",
+      "text_extraction": "0.25s",
+      "embedding_creation": "4.15s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.15s",
+      "qa_processing": "2.40s",
+      "total": "10.53s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period?",
+      "answer": "The grace period is 30 days."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the benefits?",
+      "answer": "The benefits of the policy include a No Claim Discount of 5% every claim-free year, a family discount of 5% if more than one family member is covered, and a 10% discount for online purchases and renewals made through the company's website. Additionally, the policy offers portability, renewable coverage, and accrued continuity benefits for those who have been continuously covered without lapses."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the premium amount?",
+      "answer": "The premium amount is not mentioned in the provided text."
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

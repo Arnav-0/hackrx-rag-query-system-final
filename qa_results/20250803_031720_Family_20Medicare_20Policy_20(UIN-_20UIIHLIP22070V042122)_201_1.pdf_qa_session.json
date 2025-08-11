@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250803_031720",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:17:20.529710"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "3.43s",
+      "text_extraction": "0.24s",
+      "embedding_creation": "4.01s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.01s",
+      "qa_processing": "7.37s",
+      "total": "15.18s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+      "answer": "30 days"
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+      "answer": "48 months"
+    },
+    {
+      "question_id": 3,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Yes, the policy does cover maternity expenses, but there are several conditions that must be met for the coverage to apply. Here are the key conditions:\n\n- The family Medicare policy with the optional maternity cover must have been continuously in force for a minimum of 24 months.\n- The benefit is only available to insured persons who do not already have two or more living children.\n- The company's maximum liability per delivery or termination is limited to 10% of the sum insured, subject to a maximum of Rs. 40,000 for normal delivery and Rs. 60,000 for a caesarean section. The company's total liability under this clause cannot exceed 10% of the sum insured in any one policy period.\n- Maternity expenses are covered only if they are incurred in a Hospital/Nursing Home as an in-patient in India. \n- Surrogate or vicarious pregnancy is not covered.\n- Expenses incurred in connection with the voluntary medical termination of pregnancy during the first twelve weeks from the date of conception are not covered.\n- Pre-natal and post-natal expenses are only covered if the insured person is admitted to a Hospital/Nursing Home and receives treatment there.\n- Pre and post-hospitalization benefits are not available under the maternity expenses cover.\n- The restore sum insured (if applicable) can be utilized only for illnesses/diseases unrelated to the pregnancy"
+    },
+    {
+      "question_id": 4,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "2 years"
+    },
+    {
+      "question_id": 5,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, the medical expenses for an organ donor are covered under this policy, but only if certain conditions are met. These conditions include conformity with the Transplantation of Human Organs Act 1994, a certified connection between the donor's organ and the insured person's condition, and various exclusions such as pre- and post-hospitalization expenses, organ transportation costs, and experimental procedures."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

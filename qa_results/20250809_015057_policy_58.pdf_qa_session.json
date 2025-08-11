@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_015057",
+    "filename": "policy_58.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T01:50:57.072677"
+  },
+  "document_info": {
+    "filename": "policy_58.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.59s",
+      "text_extraction": "0.08s",
+      "embedding_creation": "1.87s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "1.92s",
+      "qa_processing": "1.86s",
+      "total": "4.54s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the extent of coverage for AYUSH treatments?",
+      "answer": "The insurance company will cover medical and/or hospitalization treatments given under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

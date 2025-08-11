@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250807_112939",
+    "filename": "policy_11.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-07T11:29:39.349373"
+  },
+  "document_info": {
+    "filename": "policy_11.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 10,
+    "answers_generated": 10,
+    "processing_times": {
+      "download": "0.44s",
+      "text_extraction": "0.15s",
+      "embedding_creation": "4.17s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "4.20s",
+      "qa_processing": "8.43s",
+      "total": "13.26s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+      "answer": "The grace period allowed for premium payments is thirty days from the date payment is due."
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+      "answer": "The waiting period for coverage of pre-existing diseases (PED) is thirty-six (36) months from the inception date of the initial policy, provided there is continuous coverage during this period."
+    },
+    {
+      "question_id": 3,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Maternity expenses are covered by the policy, subject to the following conditions:  - The insured female must be aged between 18 and 45 years old. - A waiting period of 24 months is required from the inception of the policy or the date of inclusion of the insured person, whichever is the later date. - Coverage extends to a maximum of two deliveries or terminations during the lifetime of the policy. - Only one delivery or termination is covered per policy period. - The policy does not extend to maternity expenses of a surrogate mother unless the claim falls under the infertility section. Exclusions to the maternity coverage include pre and post-hospitalization expenses, with the exception of prenatal and postnatal treatment. Ectopic pregnancy and multiple deliveries or terminations within a single policy period are also not covered."
+    },
+    {
+      "question_id": 4,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "The estimated time for project completion is one year."
+    },
+    {
+      "question_id": 5,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Medical expenses for organ donors are covered by this policy if the following conditions are met: 1. Compliance with the Transplantation of Human Organs Act, 1994. 2. The donated organ is intended for an insured person. 3. Expenses are incurred during the donor's hospitalization as an inpatient in a hospital. Please refer to the policy document for full details and specific exclusions or limitations that may apply."
+    },
+    {
+      "question_id": 6,
+      "question": "What is the No Claim Discount (NCD) offered in this policy?",
+      "answer": "A No Claim Discount (NCD) of 5% is uniformly applied to the base premium."
+    },
+    {
+      "question_id": 7,
+      "question": "Is there a benefit for preventive health check-ups?",
+      "answer": "Health check-up expenses are eligible for reimbursement biennially, contingent on the continuous renewal of the policy with the company."
+    },
+    {
+      "question_id": 8,
+      "question": "How does the policy define a 'Hospital'?",
+      "answer": "A 'Hospital,' as defined by the policy, refers to an institution that meets the following criteria: 1. Established for the primary purpose of treating diseases and injuries. 2. Registered with the relevant local authorities. 3. Operated under the supervision of a qualified and registered medical practitioner. 4. Employs qualified nursing staff. 5. Has a fully equipped operating theater. 6. Maintains daily patient records that are accessible to authorized personnel from the insurance company. This definition ensures that the institution providing healthcare services adheres to specific standards and can be distinguished from other types of medical facilities."
+    },
+    {
+      "question_id": 9,
+      "question": "What is the extent of coverage for AYUSH treatments?",
+      "answer": "The insurance policy extends coverage to include medical and hospitalization treatments administered through Ayurveda, Yoga and Naturopathy, Unani, Siddha, and Homeopathy systems."
+    },
+    {
+      "question_id": 10,
+      "question": "Are there any sub-limits on room rent and ICU charges for Plan A?",
+      "answer": "Plan A features sub-limits on room rent and ICU charges. Daily room charges and intensive care unit fees are payable up to the limits specified in the Table of Benefits. These limits do not apply if the treatment is for a listed procedure in a Preferred Provider Network (PPN) as a package."
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_answers": 10,
+    "processing_complete": true
+  }
+}

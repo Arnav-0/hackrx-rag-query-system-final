@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250808_003021",
+    "filename": "document_de32998e684c4779817233512016f573.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Test%20/Pincode%20data.xlsx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A50%3A43Z&se=2026-08-05T18%3A50%3A00Z&sr=b&sp=r&sig=xf95kP3RtMtkirtUMFZn%2FFNai6sWHarZsTcvx8ka9mI%3D",
+    "processing_date": "2025-08-08T00:30:21.537907"
+  },
+  "document_info": {
+    "filename": "document_de32998e684c4779817233512016f573.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 12969,
+    "text_length": 2793,
+    "chunks_created": 2,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "0.07s",
+      "text_extraction": "0.01s",
+      "embedding_creation": "0.51s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "0.53s",
+      "qa_processing": "1.42s",
+      "total": "2.06s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the phone number of Aditya Roy?",
+      "answer": "HackRx"
+    },
+    {
+      "question_id": 2,
+      "question": "What is the pincode of Anjali Shah?",
+      "answer": "HackRx"
+    },
+    {
+      "question_id": 3,
+      "question": "What is the highest salary earned by a person named Aarav Sharma?",
+      "answer": "HackRx"
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

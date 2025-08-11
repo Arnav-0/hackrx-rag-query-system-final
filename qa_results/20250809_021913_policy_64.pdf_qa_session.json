@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_021913",
+    "filename": "policy_64.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T02:19:13.647099"
+  },
+  "document_info": {
+    "filename": "policy_64.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.39s",
+      "text_extraction": "0.13s",
+      "embedding_creation": "3.34s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "3.42s",
+      "qa_processing": "2.99s",
+      "total": "7.09s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, medical expenses for an organ donor are covered under this policy, provided that certain conditions are met, including compliance with the Transplantation of Human Organs Act 1994 and its amendments, and that the organ is used for an insured person with a medical recommendation for an organ transplant."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

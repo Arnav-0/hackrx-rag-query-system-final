@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250803_021930",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T02:19:30.053592"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "2.71s",
+      "text_extraction": "0.24s",
+      "embedding_creation": "4.09s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.10s",
+      "qa_processing": "4.41s",
+      "total": "11.50s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period for premium payment under the National Parivar Mediclaim Plus Policy?",
+      "answer": "30 days"
+    },
+    {
+      "question_id": 2,
+      "question": "What is the waiting period for pre-existing diseases (PED) to be covered?",
+      "answer": "48 months"
+    },
+    {
+      "question_id": 3,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "The policy does cover maternity expenses, but there are several conditions that must be met. First, the family Medicare policy with the optional maternity cover must have been continuously in force for a minimum of 24 months. Additionally, those insured persons who already have two or more living children will not be eligible for this benefit. The company's maximum liability per delivery or termination is limited to 10% of the sum insured, up to a maximum of Rs. 40,000 for normal delivery and Rs. 60,000 for a caesarean section. This benefit is only available to the insured or their spouse and is limited to two deliveries or terminations during the lifetime of the insured person."
+    },
+    {
+      "question_id": 4,
+      "question": "What is the waiting period for cataract surgery?",
+      "answer": "2 years"
+    },
+    {
+      "question_id": 5,
+      "question": "Are the medical expenses for an organ donor covered under this policy?",
+      "answer": "Yes, the medical expenses for an organ donor are covered under this policy, but only if certain conditions are met. These conditions include the donation conforming to the Transplantation of Human Organs Act 1994, the existence of an admitted claim for the recipient of the organ, and various exclusions such as pre- and post-hospitalization expenses, screening expenses, organ transportation costs, and experimental transplants."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

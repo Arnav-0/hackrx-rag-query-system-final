@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250803_020605",
+    "filename": "policy_4_2.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+    "processing_date": "2025-08-03T02:06:05.611926"
+  },
+  "document_info": {
+    "filename": "policy_4_2.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "6.57s",
+      "text_extraction": "0.31s",
+      "embedding_creation": "4.38s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.38s",
+      "qa_processing": "3.82s",
+      "total": "15.14s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is this document about?",
+      "answer": "This document is about an insurance policy, specifically the National Parivar Mediclaim Plus Policy, and outlines the terms and conditions of the policy, including the procedure for reimbursement of claims and the documents required to support those claims. It also includes information about the services offered by the TPA (Third-Party Administrator) and the definition of certain terms related to the policy."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the main topics covered?",
+      "answer": "The text covers topics related to healthcare and insurance, specifically outlining items that are included or excluded from various types of charges and expenses. It also includes information about waiting periods, coverage for specific treatments and procedures, and definitions related to infertility treatments."
+    },
+    {
+      "question_id": 3,
+      "question": "What is the purpose of this document?",
+      "answer": "This document outlines the terms and conditions of the National Parivar Mediclaim Plus Policy, including details about claim procedures, reimbursement, and exclusions."
+    },
+    {
+      "question_id": 4,
+      "question": "Who is the intended audience?",
+      "answer": "The intended audience for this text appears to be insurance policyholders or individuals considering purchasing an insurance policy. The text outlines the terms, conditions, and exclusions of a health insurance policy, including details on renewals, claims, and coverage limits. It also mentions tax benefits that the insured can avail, which would be relevant to policyholders."
+    },
+    {
+      "question_id": 5,
+      "question": "What are the key conclusions or recommendations?",
+      "answer": "The document outlines the terms and conditions of the National Parivar Mediclaim Plus Policy, including coverage for specific illnesses and treatments, waiting periods, and exclusions. It also provides details on the items that are covered under the policy, such as medical expenses related to HIV/AIDS, mental illness, and modern treatments."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

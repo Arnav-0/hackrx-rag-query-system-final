@@ -1,0 +1,533 @@
+{
+  "session_info": {
+    "timestamp": "20250803_022343",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T02:23:43.627516"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 100,
+    "answers_generated": 100,
+    "processing_times": {
+      "download": "2.58s",
+      "text_extraction": "0.19s",
+      "embedding_creation": "4.30s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "4.31s",
+      "qa_processing": "41.47s",
+      "total": "48.57s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Question 0?",
+      "answer": "I'm sorry, I don't understand your request. Could you please clarify the question you would like me to answer?"
+    },
+    {
+      "question_id": 2,
+      "question": "Question 1?",
+      "answer": "What is the definition of illness?"
+    },
+    {
+      "question_id": 3,
+      "question": "Question 2?",
+      "answer": "What are some exclusions to the insurance policy?"
+    },
+    {
+      "question_id": 4,
+      "question": "Question 3?",
+      "answer": "What is the definition of psychosomatic disorder?"
+    },
+    {
+      "question_id": 5,
+      "question": "Question 4?",
+      "answer": "lf any claim made by the Insured Person, is in any respect fraudulent, or if any false statement, or declaration is made or used in support thereof, or if any fraudulent means or devices are used by the Insured Person or anyone acting on his/her behalf to obtain any benefit under this policy, all benefits under this policy and the premium paid shall be forfeited."
+    },
+    {
+      "question_id": 6,
+      "question": "Question 5?",
+      "answer": "What is the definition of a hospital or nursing home?"
+    },
+    {
+      "question_id": 7,
+      "question": "Question 6?",
+      "answer": "What is the definition of an injury?"
+    },
+    {
+      "question_id": 8,
+      "question": "Question 7?",
+      "answer": "Breach of law"
+    },
+    {
+      "question_id": 9,
+      "question": "Question 8?",
+      "answer": "Routine eye-examinations, cost of spectacles, contact lenses."
+    },
+    {
+      "question_id": 10,
+      "question": "Question 9?",
+      "answer": "DEDUCTIBLE is a cost sharing requirement under a Health Insurance Policy that provides that the Insurer will not be liable for a specified rupee amount in case of Indemnity policies and for a specified number of days/hours in case of hospital cash policies which will apply before any benefits are payable by the Insurer. A deductible does not reduce the sum insured."
+    },
+    {
+      "question_id": 11,
+      "question": "Question 10?",
+      "answer": "Dental Treatment means a treatment related to teeth or structures supporting teeth including examinations, fillings (where appropriate), crowns, extractions and surgery."
+    },
+    {
+      "question_id": 12,
+      "question": "Question 11?",
+      "answer": "Expenses related to the treatment for correction of eyesight due to refractive error less than 7.5 dioptres."
+    },
+    {
+      "question_id": 13,
+      "question": "Question 12?",
+      "answer": "Expenses related to any unproven treatment, services and supplies for or in connection with any treatment."
+    },
+    {
+      "question_id": 14,
+      "question": "Question 13?",
+      "answer": "Question 13: What does \"unproven treatments\" mean in the context of the policy wordings?"
+    },
+    {
+      "question_id": 15,
+      "question": "Question 14?",
+      "answer": "HOSPITAL/NURSING HOME means any institution established for in-patient care and day care treatment of illness and/or injuries and which has been registered as a Hospital with the local authorities under the Clinical establishments (Registration and Regulation) Act, 2010 or under the enactments specified under the Schedule of Section 56(1) of the said Act OR complies with all minimum criteria as under"
+    },
+    {
+      "question_id": 16,
+      "question": "Question 15?",
+      "answer": "All Illness/expenses caused by ionizing radiation or contamination by radioactivity from any nuclear fuel (explosive or hazardous form) or from any nuclear waste"
+    },
+    {
+      "question_id": 17,
+      "question": "Question 16?",
+      "answer": "Question 16: What does ILLNESS mean?"
+    },
+    {
+      "question_id": 18,
+      "question": "Question 17?",
+      "answer": "INJURY means accidental physical bodily harm excluding illness or disease solely and directly caused by external, violent and visible and evident means which is verified and certified by a Medical Practitioner."
+    },
+    {
+      "question_id": 19,
+      "question": "Question 18?",
+      "answer": "Congenital External Diseases, Defects or anomalies."
+    },
+    {
+      "question_id": 20,
+      "question": "Question 19?",
+      "answer": "Circumcision unless necessary for Treatment of an Illness or Injury not excluded hereunder or due to an Accident."
+    },
+    {
+      "question_id": 21,
+      "question": "Question 20?",
+      "answer": "Circumcision unless necessary for Treatment of an Illness or Injury not excluded hereunder or due to an Accident."
+    },
+    {
+      "question_id": 22,
+      "question": "Question 21?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 23,
+      "question": "Question 22?",
+      "answer": "Routine eye-examinations, cost of spectacles, contact lenses."
+    },
+    {
+      "question_id": 24,
+      "question": "Question 23?",
+      "answer": "Cost of hearing aids; including optometric therapy"
+    },
+    {
+      "question_id": 25,
+      "question": "Question 24?",
+      "answer": "MEDICALLY NECESSARY TREATMENT is defined as any treatment, tests, medication, or stay in hospital or part of a stay in hospital which is required for the medical management of the illness or injury suffered by the Insured"
+    },
+    {
+      "question_id": 26,
+      "question": "Question 25?",
+      "answer": "MEDICAL PRACTITIONER is a person who holds a valid registration from the Medical Council of any State of India or Medical Council of India or Council for Indian Medicine or for Homeopathy set up by the Government of India or a State Government and is thereby entitled to practice medicine within its jurisdiction; and is acting within the scope and jurisdiction of license."
+    },
+    {
+      "question_id": 27,
+      "question": "Question 26?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 28,
+      "question": "Question 27?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 29,
+      "question": "Question 28?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 30,
+      "question": "Question 29?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 31,
+      "question": "Question 30?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 32,
+      "question": "Question 31?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 33,
+      "question": "Question 32?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 34,
+      "question": "Question 33?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 35,
+      "question": "Question 34?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 36,
+      "question": "Question 35?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 37,
+      "question": "Question 36?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 38,
+      "question": "Question 37?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 39,
+      "question": "Question 38?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 40,
+      "question": "Question 39?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 41,
+      "question": "Question 40?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 42,
+      "question": "Question 41?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 43,
+      "question": "Question 42?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 44,
+      "question": "Question 43?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 45,
+      "question": "Question 44?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 46,
+      "question": "Question 45?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 47,
+      "question": "Question 46?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 48,
+      "question": "Question 47?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 49,
+      "question": "Question 48?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 50,
+      "question": "Question 49?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 51,
+      "question": "Question 50?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 52,
+      "question": "Question 51?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 53,
+      "question": "Question 52?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 54,
+      "question": "Question 53?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 55,
+      "question": "Question 54?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 56,
+      "question": "Question 55?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 57,
+      "question": "Question 56?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 58,
+      "question": "Question 57?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 59,
+      "question": "Question 58?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 60,
+      "question": "Question 59?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 61,
+      "question": "Question 60?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 62,
+      "question": "Question 61?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 63,
+      "question": "Question 62?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 64,
+      "question": "Question 63?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 65,
+      "question": "Question 64?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 66,
+      "question": "Question 65?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 67,
+      "question": "Question 66?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 68,
+      "question": "Question 67?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 69,
+      "question": "Question 68?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 70,
+      "question": "Question 69?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 71,
+      "question": "Question 70?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 72,
+      "question": "Question 71?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/embed'"
+    },
+    {
+      "question_id": 73,
+      "question": "Question 72?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 74,
+      "question": "Question 73?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 75,
+      "question": "Question 74?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/embed'"
+    },
+    {
+      "question_id": 76,
+      "question": "Question 75?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 77,
+      "question": "Question 76?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/embed'"
+    },
+    {
+      "question_id": 78,
+      "question": "Question 77?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 79,
+      "question": "Question 78?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 80,
+      "question": "Question 79?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 81,
+      "question": "Question 80?",
+      "answer": "The answer is 8. Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof."
+    },
+    {
+      "question_id": 82,
+      "question": "Question 81?",
+      "answer": "I do not have enough information to answer this question."
+    },
+    {
+      "question_id": 83,
+      "question": "Question 82?",
+      "answer": "The answer is 54."
+    },
+    {
+      "question_id": 84,
+      "question": "Question 83?",
+      "answer": "The answer is 21."
+    },
+    {
+      "question_id": 85,
+      "question": "Question 84?",
+      "answer": "The answer is 21."
+    },
+    {
+      "question_id": 86,
+      "question": "Question 85?",
+      "answer": "The answer is 17."
+    },
+    {
+      "question_id": 87,
+      "question": "Question 86?",
+      "answer": "The answer is 17."
+    },
+    {
+      "question_id": 88,
+      "question": "Question 87?",
+      "answer": "The answer is 54."
+    },
+    {
+      "question_id": 89,
+      "question": "Question 88?",
+      "answer": "I'm sorry, I cannot find the answer to Question 88 in the provided context."
+    },
+    {
+      "question_id": 90,
+      "question": "Question 89?",
+      "answer": "Psychiatric Disorder means clinically significant psychological or behavioral syndrome that causes significant distress, disability, or loss of freedom."
+    },
+    {
+      "question_id": 91,
+      "question": "Question 90?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 92,
+      "question": "Question 91?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/embed'"
+    },
+    {
+      "question_id": 93,
+      "question": "Question 92?",
+      "answer": "I'm sorry, but I cannot find the answer to this question in the given context."
+    },
+    {
+      "question_id": 94,
+      "question": "Question 93?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 95,
+      "question": "Question 94?",
+      "answer": "I'm sorry, I cannot find the answer to question 94."
+    },
+    {
+      "question_id": 96,
+      "question": "Question 95?",
+      "answer": "The answer is 24."
+    },
+    {
+      "question_id": 97,
+      "question": "Question 96?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/generate'"
+    },
+    {
+      "question_id": 98,
+      "question": "Question 97?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 99,
+      "question": "Question 98?",
+      "answer": "I'm sorry, I cannot find the answer to this question in the provided text."
+    },
+    {
+      "question_id": 100,
+      "question": "Question 99?",
+      "answer": "Error processing question: 401, message='Unauthorized', url='https://api.cohere.ai/v1/embed'"
+    }
+  ],
+  "summary": {
+    "total_questions": 100,
+    "total_answers": 100,
+    "processing_complete": true
+  }
+}

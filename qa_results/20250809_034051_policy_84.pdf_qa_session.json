@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_034051",
+    "filename": "policy_84.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/policy.pdf?sv=2023-01-03&st=2025-07-04T09%3A11%3A24Z&se=2027-07-05T09%3A11%3A00Z&sr=b&sp=r&sig=N4a9OU0w0QXO6AOIBiu4bpl7AXvEZogeT%2FjUHNO7HzQ%3D",
+    "processing_date": "2025-08-09T03:40:51.016950"
+  },
+  "document_info": {
+    "filename": "policy_84.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.65s",
+      "text_extraction": "0.12s",
+      "embedding_creation": "4.41s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "4.55s",
+      "qa_processing": "7.18s",
+      "total": "12.76s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Does this policy cover maternity expenses, and what are the conditions?",
+      "answer": "Yes, the policy covers maternity expenses for female insured persons, including prenatal and post-natal hospitalization, necessary vaccinations for the newborn, and medical treatment for childbirth (including complicated deliveries and caesarean sections). However, there are conditions that must be met for the coverage to apply:\n\n- The female insured person must have been continuously covered under the policy for at least 24 months before availing of maternity benefits.\n- There is a waiting period of 24 months for maternity claims, which can be waived in case of delivery, miscarriage, or abortion induced by accident.\n- Only two deliveries or terminations will be covered under the policy and its renewals.\n- Only one delivery or lawful medical termination of pregnancy is allowed during a single policy period.\n- Maternity expenses of the surrogate mother are covered only if the claim is admitted under the infertility section.\n- Ectopic pregnancy is covered under 'In-patient treatment' if established by medical reports.\n- Pre and post-hospitalization expenses are covered, excluding pre and post-natal treatment."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

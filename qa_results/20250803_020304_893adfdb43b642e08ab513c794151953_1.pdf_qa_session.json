@@ -1,0 +1,48 @@
+{
+  "session_info": {
+    "timestamp": "20250803_020304",
+    "filename": "893adfdb43b642e08ab513c794151953_1.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/893adfdb43b642e08ab513c794151953.pdf",
+    "processing_date": "2025-08-03T02:03:04.190144"
+  },
+  "document_info": {
+    "filename": "893adfdb43b642e08ab513c794151953_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 704602,
+    "text_length": 111928,
+    "chunks_created": 69,
+    "questions_processed": 3,
+    "answers_generated": 3,
+    "processing_times": {
+      "download": "4.49s",
+      "text_extraction": "0.66s",
+      "embedding_creation": "4.70s",
+      "faiss_indexing": "0.08s",
+      "rag_processing": "4.79s",
+      "qa_processing": "2.68s",
+      "total": "12.81s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is this document about?",
+      "answer": "This document is about an insurance policy, specifically the National Parivar Mediclaim Plus Policy, and outlines the terms and conditions of the policy, including the benefits covered, the claims process, and the time limits for submitting documents and notifying claims."
+    },
+    {
+      "question_id": 2,
+      "question": "What are the main points covered in this document?",
+      "answer": "The document outlines the terms and conditions of a health insurance policy, including exclusions, waiting periods, and claim procedures. It also provides a list of items that are covered under the policy, such as medical expenses, hospital charges, and specific items like oxygen masks and surgical blades. Additionally, the document specifies the conditions under which claims will be reimbursed and the documentation required for reimbursement."
+    },
+    {
+      "question_id": 3,
+      "question": "Who is the target audience for this document?",
+      "answer": "The target audience for this document is policyholders of the National Parivar Mediclaim Plus Policy in India."
+    }
+  ],
+  "summary": {
+    "total_questions": 3,
+    "total_answers": 3,
+    "processing_complete": true
+  }
+}

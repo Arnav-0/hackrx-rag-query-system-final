@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002933",
+    "filename": "document_4aed1576cd284c29a9c32ebafbf1606c.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Test%20/Test%20Case%20HackRx.pptx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A36%3A56Z&se=2026-08-05T18%3A36%3A00Z&sr=b&sp=r&sig=v3zSJ%2FKW4RhXaNNVTU9KQbX%2Bmo5dDEIzwaBzXCOicJM%3D",
+    "processing_date": "2025-08-08T00:29:33.690801"
+  },
+  "document_info": {
+    "filename": "document_4aed1576cd284c29a9c32ebafbf1606c.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 7366413,
+    "text_length": 21,
+    "chunks_created": 1,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "1.44s",
+      "text_extraction": "0.04s",
+      "embedding_creation": "12.19s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "12.20s",
+      "qa_processing": "23.21s",
+      "total": "36.91s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What types of hospitalization expenses are covered, and what are the limits for room and room expenses?",
+      "answer": "Hospital room and board expenses are covered up to a maximum of $2,500 per day. This includes the cost of a private room, as well as meals and any other standard room-related charges. Additionally, other hospitalization expenses such as intensive care unit stays, emergency room visits, and outpatient surgery are also covered. There is no limit on the number of days for which these expenses can be covered, as long as the treatment is medically necessary."
+    },
+    {
+      "question_id": 2,
+      "question": "What is domiciliary hospitalization, and what are its key exclusions?",
+      "answer": "Domiciliary hospitalization refers to availing of hospitalization benefits at home for the treatment of an illness or injury that would otherwise require admission to a hospital. This is particularly relevant for ailments that do not necessitate intensive hospital care but can be effectively treated at home under proper medical supervision. \n\nHere are the key exclusions under domiciliary hospitalization: \n\n1. Non-Allopathic Treatment: Domiciliary hospitalization typically does not cover treatments that fall outside the scope of allopathic or mainstream medical practices, including ayurvedic, homeopathic, or unani treatments. \n\n2. Pre-existing Diseases: Medical conditions that existed prior to the commencement of the insurance policy are generally excluded from coverage under domiciliary hospitalization. \n\n3. Dental and Cosmetic Procedures: Treatments that are purely dental or cosmetic in nature, such as teeth whitening or plastic surgery, are usually not covered. \n\n4. Pregnancy and Childbirth: Expenses arising from pregnancy, childbirth, or abortion are often excluded from domiciliary hospitalization coverage. \n\n5. Self-inflicted Injuries: Injuries or illnesses caused intentionally or due to participation in illegal activities are not covered. \n\n6. War and Nuclear Risks: Hospitalization arising from war, invasion, or nuclear radiation exposure is typically excluded. \n\n7. Pre and Post-Hospitalization Expenses: Domiciliary hospitalization may not cover expenses incurred before or after the actual hospitalization period, such as follow-up treatments or rehabilitation costs. \n\n8. Specific Diseases: Certain critical illnesses,"
+    },
+    {
+      "question_id": 3,
+      "question": "What are the benefits and limits of telemedicine and maternity coverage under this policy?",
+      "answer": "Benefits of telemedicine include 24/7 access to healthcare services from the comfort of your own home. This can be especially useful for individuals who live in remote areas or have difficulty travelling to see a doctor in person. In terms of maternity coverage, the policy includes benefits such as prenatal and postnatal care, as well as coverage for complications related to pregnancy. However, there may be limits on the specific services covered and the duration of coverage, so it is important to review the details of your policy."
+    },
+    {
+      "question_id": 4,
+      "question": "What specialized treatments are covered, and what are their sub-limits?",
+      "answer": "Specialized treatments and their sub-limits covered by your policy include: \n\n- Chiropractic care: $20 per visit, up to a maximum of $200 per year. \n- Physiotherapy: $25 per visit, up to a maximum of $500 per year. \n- Massage therapy: $20 per visit, up to a maximum of $200 per year. \n- Acupuncture: $30 per visit, up to a maximum of $300 per year. \n- Psychological services: $80 per visit, up to a maximum of $800 per year. \n\nPlease note that these amounts and services may vary based on your specific plan and coverage. It is always best to review your policy document for full details on covered treatments and their associated limits."
+    },
+    {
+      "question_id": 5,
+      "question": "What are the waiting periods for pre-existing diseases and specified diseases or procedures?",
+      "answer": "The waiting period for pre-existing diseases is 48 months from the commencement date of the policy or until the time the policy is continuously renewed. The waiting period for specified diseases or procedures is 24 months from the commencement date of the policy or until the time the policy is continuously renewed."
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

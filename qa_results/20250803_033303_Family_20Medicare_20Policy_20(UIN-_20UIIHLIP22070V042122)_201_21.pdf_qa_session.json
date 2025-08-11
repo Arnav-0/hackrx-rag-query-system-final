@@ -1,0 +1,43 @@
+{
+  "session_info": {
+    "timestamp": "20250803_033303",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_21.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:33:03.370447"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_21.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 2,
+    "answers_generated": 2,
+    "processing_times": {
+      "download": "6.66s",
+      "text_extraction": "0.20s",
+      "embedding_creation": "3.87s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "3.90s",
+      "qa_processing": "9.04s",
+      "total": "19.82s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period? (Request 1)",
+      "answer": "The grace period is the 30 days after the policy period ends during which the policy can be renewed without losing continuity benefits."
+    },
+    {
+      "question_id": 2,
+      "question": "What is covered? (Request 1)",
+      "answer": "The insurance policy covers day care treatment, hospitalization, maternity expenses, newborn baby care, and various treatments and advancements in technology as listed in the table."
+    }
+  ],
+  "summary": {
+    "total_questions": 2,
+    "total_answers": 2,
+    "processing_complete": true
+  }
+}

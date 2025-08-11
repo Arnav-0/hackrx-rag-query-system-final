@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250809_041235",
+    "filename": "document_b67b30d049324831bcb6d01cbf88dee3.pdf",
+    "document_url": "https://register.hackrx.in/utils/get-secret-token?hackTeam=5097",
+    "processing_date": "2025-08-09T04:12:35.865968"
+  },
+  "document_info": {
+    "filename": "document_b67b30d049324831bcb6d01cbf88dee3.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 1576,
+    "text_length": 49,
+    "chunks_created": 1,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "1.22s",
+      "text_extraction": "0.02s",
+      "embedding_creation": "0.49s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "0.50s",
+      "qa_processing": "1.30s",
+      "total": "3.06s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Go to the link and get the secret token and return it",
+      "answer": "c6eb9cb8c278f262b5706cc013a1"
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

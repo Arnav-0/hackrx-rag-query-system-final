@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250807_114215",
+    "filename": "indian_constitution_1.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/indian_constitution.pdf?sv=2023-01-03&st=2025-07-28T06%3A42%3A00Z&se=2026-11-29T06%3A42%3A00Z&sr=b&sp=r&sig=5Gs%2FOXqP3zY00lgciu4BZjDV5QjTDIx7fgnfdz6Pu24%3D",
+    "processing_date": "2025-08-07T11:42:15.429161"
+  },
+  "document_info": {
+    "filename": "indian_constitution_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 2413611,
+    "text_length": 869572,
+    "chunks_created": 558,
+    "questions_processed": 10,
+    "answers_generated": 10,
+    "processing_times": {
+      "download": "0.33s",
+      "text_extraction": "0.67s",
+      "embedding_creation": "29.67s",
+      "faiss_indexing": "0.03s",
+      "rag_processing": "29.73s",
+      "qa_processing": "26.92s",
+      "total": "57.70s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "If my car is stolen, what case will it be in law?",
+      "answer": "Criminal law"
+    },
+    {
+      "question_id": 2,
+      "question": "If I am arrested without a warrant, is that legal?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 3,
+      "question": "If someone denies me a job because of my caste, is that allowed?",
+      "answer": "No, it is not allowed to deny someone a job because of their caste. According to the Indian Constitution, there should be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State."
+    },
+    {
+      "question_id": 4,
+      "question": "If the government takes my land for a project, can I stop it?",
+      "answer": "No, the government can acquire your land for a project, but you are entitled to receive compensation at a rate that is no less than the market value of the land."
+    },
+    {
+      "question_id": 5,
+      "question": "If my child is forced to work in a factory, is that legal?",
+      "answer": "No, it is not legal for a child below the age of fourteen to be employed to work in any factory or mine or engaged in any other hazardous employment."
+    },
+    {
+      "question_id": 6,
+      "question": "If I am stopped from speaking at a protest, is that against my rights?",
+      "answer": "Yes, it is against your rights to be stopped from speaking at a protest. The Constitution of India guarantees its citizens the right to freedom of speech and expression, as well as the right to assemble peaceably and without arms."
+    },
+    {
+      "question_id": 7,
+      "question": "If a religious place stops me from entering because I'm a woman, is that constitutional?",
+      "answer": "No, that is not constitutional. The Constitution of India guarantees equality before the law and prohibits discrimination on the grounds of religion, race, caste, sex, or place of birth. It specifically states that no citizen shall be subject to any disability or restriction with regard to access to public places on the basis of these factors."
+    },
+    {
+      "question_id": 8,
+      "question": "If I change my religion, can the government stop me?",
+      "answer": "No, the government cannot stop you from changing your religion. The Constitution of India guarantees freedom of conscience and the right to freely profess, practice, and propagate religion. This means that individuals are free to choose and change their religious beliefs without interference from the state."
+    },
+    {
+      "question_id": 9,
+      "question": "If the police torture someone in custody, what right is being violated?",
+      "answer": "The right to protection of life and personal liberty is being violated."
+    },
+    {
+      "question_id": 10,
+      "question": "If I'm denied admission to a public university because I'm from a backward community, can I do something?",
+      "answer": "Yes, you can file a complaint with the National Commission for Backward Classes."
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_answers": 10,
+    "processing_complete": true
+  }
+}

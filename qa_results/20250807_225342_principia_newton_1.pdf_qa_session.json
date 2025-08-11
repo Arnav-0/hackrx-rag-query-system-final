@@ -1,0 +1,93 @@
+{
+  "session_info": {
+    "timestamp": "20250807_225342",
+    "filename": "principia_newton_1.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/principia_newton.pdf?sv=2023-01-03&st=2025-07-28T07%3A20%3A32Z&se=2026-07-29T07%3A20%3A00Z&sr=b&sp=r&sig=V5I1QYyigoxeUMbnUKsdEaST99F5%2FDfo7wpKg9XXF5w%3D",
+    "processing_date": "2025-08-07T22:53:42.440670"
+  },
+  "document_info": {
+    "filename": "principia_newton_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 60451456,
+    "text_length": 1756496,
+    "chunks_created": 1111,
+    "questions_processed": 12,
+    "answers_generated": 12,
+    "processing_times": {
+      "download": "6.31s",
+      "text_extraction": "0.99s",
+      "embedding_creation": "41.05s",
+      "faiss_indexing": "0.05s",
+      "rag_processing": "41.15s",
+      "qa_processing": "41.17s",
+      "total": "89.80s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "How does Newton define 'quantity of motion' and how is it distinct from 'force'?",
+      "answer": "Newton defines 'quantity of motion' as the measure of the same, arising from the velocity and quantity of matter conjoined. He goes on to explain that the motion of the whole is the sum of the motions of all its parts. This is distinct from 'force', which he defines as a power of resisting by which every body, as much as in it lies, endeavours to persevere in its present state, whether it be at rest or moving uniformly forward in a straight line."
+    },
+    {
+      "question_id": 2,
+      "question": "According to Newton, what are the three laws of motion and how do they apply in celestial mechanics?",
+      "answer": "The three laws of motion are:\n1. Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon.\n2. The alteration of motion is ever proportional to the motive force impressed; and is made in the direction of the right line in which that force is impressed.\n3. To every action, there is always opposed an equal reaction: or the mutual actions of two bodies upon each other are always equal, and directed to contrary parts."
+    },
+    {
+      "question_id": 3,
+      "question": "How does Newton derive Kepler's Second Law (equal areas in equal times) from his laws of motion and gravitation?",
+      "answer": "Newton demonstrates that the force which retained the planet in its orbit was always directed to the sun."
+    },
+    {
+      "question_id": 4,
+      "question": "How does Newton demonstrate that gravity is inversely proportional to the square of the distance between two masses?",
+      "answer": "Newton demonstrates that gravity is inversely proportional to the square of the distance between two masses by using Kepler's laws and the motion of the moon."
+    },
+    {
+      "question_id": 5,
+      "question": "What is Newton's argument for why gravitational force must act on all masses universally?",
+      "answer": "Newton's argument for why gravitational force must act on all masses universally is that all bodies about the earth gravitate towards it, and the moon also gravitates towards the earth."
+    },
+    {
+      "question_id": 6,
+      "question": "How does Newton explain the perturbation of planetary orbits due to other planets?",
+      "answer": "Newton explains that the perturbation of planetary orbits due to other planets is caused by the difference in the forces of gravity between the two planets and the sun. He uses the example of Jupiter and Saturn to illustrate this, showing that the difference in the forces of gravity between the sun and Saturn, Jupiter and Saturn, and Jupiter and the sun, results in a perturbation of Jupiter's orbit that is much smaller than that of Saturn's."
+    },
+    {
+      "question_id": 7,
+      "question": "What mathematical tools did Newton use in Principia that were precursors to calculus, and why didn't he use standard calculus notation?",
+      "answer": "Newton used his own fluxionary calculus in Principia, a precursor to modern calculus. He did not use standard calculus notation because it had not yet been widely adopted or accepted during his time."
+    },
+    {
+      "question_id": 8,
+      "question": "How does Newton use the concept of centripetal force to explain orbital motion?",
+      "answer": "Newton explains that a centripetal force is required to keep a body in orbit around a center of force. He demonstrates that the force is inversely proportional to the cube of the distance between the body and the center of force. This means that as the body moves farther away from the center, the force needed to keep it in orbit decreases. Newton also shows that the force is directly related to the square of the body's speed, so faster-moving bodies require more force to maintain their orbit."
+    },
+    {
+      "question_id": 9,
+      "question": "How does Newton handle motion in resisting media, such as air or fluids?",
+      "answer": "Newton explains that the resistance of a body in a resisting medium is proportional to the density of the fluid."
+    },
+    {
+      "question_id": 10,
+      "question": "In what way does Newton's notion of absolute space and time differ from relative motion, and how does it support his laws?",
+      "answer": "Error processing question: 429: All API keys failed. Please try again later."
+    },
+    {
+      "question_id": 11,
+      "question": "Who was the grandfather of Isaac Newton?",
+      "answer": "Robert Newton was the grandfather of Isaac Newton."
+    },
+    {
+      "question_id": 12,
+      "question": "Do we know any other descent of Isaac Newton apart from his grandfather?",
+      "answer": "No, the descent of Sir Isaac cannot be traced with certainty beyond his grandfather, Robert Newton."
+    }
+  ],
+  "summary": {
+    "total_questions": 12,
+    "total_answers": 12,
+    "processing_complete": true
+  }
+}

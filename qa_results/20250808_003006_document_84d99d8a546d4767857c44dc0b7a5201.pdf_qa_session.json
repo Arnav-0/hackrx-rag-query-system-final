@@ -1,0 +1,58 @@
+{
+  "session_info": {
+    "timestamp": "20250808_003006",
+    "filename": "document_84d99d8a546d4767857c44dc0b7a5201.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Test%20/Salary%20data.xlsx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A46%3A54Z&se=2026-08-05T18%3A46%3A00Z&sr=b&sp=r&sig=sSoLGNgznoeLpZv%2FEe%2FEI1erhD0OQVoNJFDPtqfSdJQ%3D",
+    "processing_date": "2025-08-08T00:30:06.349230"
+  },
+  "document_info": {
+    "filename": "document_84d99d8a546d4767857c44dc0b7a5201.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 12323,
+    "text_length": 1891,
+    "chunks_created": 2,
+    "questions_processed": 5,
+    "answers_generated": 5,
+    "processing_times": {
+      "download": "0.16s",
+      "text_extraction": "0.00s",
+      "embedding_creation": "0.51s",
+      "faiss_indexing": "0.00s",
+      "rag_processing": "0.53s",
+      "qa_processing": "1.57s",
+      "total": "2.29s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "Who is the highest paid individual in pincode 400001? What is his/her phone number?",
+      "answer": "Karan Malhotra is the highest paid individual in pincode 400001. His/her phone number is 9876543211."
+    },
+    {
+      "question_id": 2,
+      "question": "Tell me the name of any 1 person from pincode 110001.",
+      "answer": "Aarav Sharma"
+    },
+    {
+      "question_id": 3,
+      "question": "How many Aarav Sharma exists in the document?",
+      "answer": "There are 4 Aarav Sharma in the document."
+    },
+    {
+      "question_id": 4,
+      "question": "Give me the contact number of Pooja Nair.",
+      "answer": "1234567890"
+    },
+    {
+      "question_id": 5,
+      "question": "What is the salary of Tara Bose?",
+      "answer": "71000"
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_answers": 5,
+    "processing_complete": true
+  }
+}

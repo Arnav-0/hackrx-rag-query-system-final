@@ -1,0 +1,106 @@
+{
+  "test_summary": {
+    "total_tests": 5,
+    "successful_tests": 5,
+    "failed_tests": 0,
+    "success_rate": "100.0%"
+  },
+  "detailed_results": [
+    {
+      "test_name": "Basic_Test_1",
+      "document": "893adfdb43b642e08ab513c794151953.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/893adfdb43b642e08ab513c794151953.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "Unknown",
+      "start_time": "2025-08-03T02:05:10.216398",
+      "success": true,
+      "response_time": 19.35,
+      "answers": [
+        "This document is an insurance policy, specifically a health insurance policy. It outlines the terms and conditions of the policy, including the benefits covered, the claims process, and the time limits for submitting claims and documentation. It also includes information about the role of the third-party administrator (TPA) in processing claims and providing health care services to the insured.",
+        "The text covers topics related to healthcare and insurance, specifically outlining items that are included or excluded from various types of charges and expenses. It also includes information about waiting periods, coverage for specific treatments and procedures, and reimbursement or indemnity processes. Additionally, there is a section that defines certain medical terms and procedures related to infertility treatments.",
+        "The purpose of this document is to outline the terms and conditions of the National Parivar Mediclaim Plus Policy, including the claim procedure, time limits for submission of documents, and the types of claims that are covered.",
+        "The intended audience for this text appears to be insurance policyholders or potential policyholders. The text outlines the terms and conditions of a health insurance policy, including eligibility, limits of coverage, policy period, tax benefits, and exclusions. It also provides definitions of key terms and outlines the claims process.",
+        "The key conclusions and recommendations are that the insurance policy covers treatments for major organ/bone marrow transplants, multiple sclerosis with persisting symptoms, open-chest CABG, permanent paralysis of limbs, and blindness. It also covers stroke resulting in permanent symptoms, cancer of specified severity, and HIV/AIDS. Mental illness and modern treatments are also covered, subject to certain conditions and exclusions."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_2",
+      "document": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+      "questions_count": 5,
+      "size_mb": 0.56,
+      "document_type": "Unknown",
+      "start_time": "2025-08-03T02:05:31.573291",
+      "success": true,
+      "response_time": 16.81,
+      "answers": [
+        "This document is an insurance policy, specifically a family medicare policy, from United India Insurance Company. It outlines the terms, conditions, and exclusions of the policy, including what is covered, the claim procedure, and the time limits for submission of documents. It also includes information on the place of treatment and payment, communication, and the basis of insurance.",
+        "The text provided outlines the terms and conditions of a family medicare policy, including coverage, exclusions, and definitions.",
+        "This document outlines the terms and conditions of a family medicare policy offered by United India Insurance Company Limited.",
+        "The intended audience for this text is individuals seeking to understand the terms and conditions of a health insurance policy.",
+        "The key conclusion is that the insurance company will not be liable for any expenses incurred that fall under the specified exclusions, which include but are not limited to cosmetic surgery, hazardous sports, and congenital external defects."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_3",
+      "document": "policy_4.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_4.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "Unknown",
+      "start_time": "2025-08-03T02:05:50.388230",
+      "success": true,
+      "response_time": 15.22,
+      "answers": [
+        "This document is about an insurance policy, specifically the National Parivar Mediclaim Plus Policy, and outlines the terms and conditions of the policy, including the procedure for reimbursement of claims and the documents required to support those claims. It also includes information about the services offered by the TPA (Third-Party Administrator) and the definition of certain terms related to the policy.",
+        "The text covers topics related to healthcare and insurance, specifically outlining items that are included or excluded from various types of charges and expenses. It also includes information about waiting periods, coverage for specific treatments and procedures, and definitions related to infertility treatments.",
+        "This document outlines the terms and conditions of the National Parivar Mediclaim Plus Policy, including details about claim procedures, reimbursement, and exclusions.",
+        "The intended audience for this text appears to be insurance policyholders or individuals considering purchasing an insurance policy. The text outlines the terms, conditions, and exclusions of a health insurance policy, including details on renewals, claims, and coverage limits. It also mentions tax benefits that the insured can avail, which would be relevant to policyholders.",
+        "The document outlines the terms and conditions of the National Parivar Mediclaim Plus Policy, including coverage for specific illnesses and treatments, waiting periods, and exclusions. It also provides details on the items that are covered under the policy, such as medical expenses related to HIV/AIDS, mental illness, and modern treatments."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_4",
+      "document": "policy_3.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_3.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "Unknown",
+      "start_time": "2025-08-03T02:06:07.614128",
+      "success": true,
+      "response_time": 18.62,
+      "answers": [
+        "This document is about an insurance policy, specifically the National Parivar Mediclaim Plus Policy, and outlines the terms and conditions of the policy, including the benefits covered, the claims process, and the time limits for submitting claims and related documents.",
+        "The text covers a variety of topics related to healthcare and insurance, including hospital charges for various items and services, subsumed charges, items covered under procedure charges, admission and registration charges, waiting periods for specific diseases, HIV/AIDS cover, mental illness cover, modern treatment coverage, definitions related to infertility treatments, and vaccination reimbursement for children.",
+        "The purpose of this document is to outline the terms and conditions of a health insurance policy, including the claims procedure, time limits, and required documentation.",
+        "The intended audience for this text appears to be insurance policyholders or individuals considering purchasing an insurance policy. The text outlines the terms, conditions, and exclusions of a health insurance policy, including details on eligibility, limits of coverage, policy period, tax benefits, and renewal. It also includes information on specific types of treatments that may or may not be covered by the policy.",
+        "The text provided is an insurance policy document, and as such, it does not contain conclusions or recommendations. However, it does outline several key aspects of the policy, including:\n\n- A list of specific diseases and conditions that are covered by the policy after a three-year waiting period.\n- Exclusions and waiting periods for certain types of expenses, such as those related to diagnostics, obesity treatment, and rest cure.\n- Coverage for modern treatments, mental illness, and HIV/AIDS-related expenses under certain conditions.\n- Details of subsumed charges for various medical items and procedures."
+      ],
+      "error": null
+    },
+    {
+      "test_name": "Basic_Test_5",
+      "document": "policy_2.pdf",
+      "url": "https://hackrx-pdf-documents.s3.amazonaws.com/saved_docs/policy_2.pdf",
+      "questions_count": 5,
+      "size_mb": 0.67,
+      "document_type": "Unknown",
+      "start_time": "2025-08-03T02:06:28.234144",
+      "success": true,
+      "response_time": 12.94,
+      "answers": [
+        "This document outlines the terms and conditions of the National Parivar Mediclaim Plus Policy, including details on claim procedures, reimbursement, and services offered by a third-party administrator (TPA).",
+        "The text covers topics related to healthcare and insurance, specifically outlining items that are included or excluded from various types of charges and expenses. It also includes information about waiting periods, coverage for specific treatments and procedures, and definitions related to infertility treatments. Additionally, there is a section that focuses on vaccination reimbursement for children.",
+        "This document is an insurance policy.",
+        "The intended audience for this text is insurance policyholders.",
+        "The key conclusions and recommendations are that the insurance policy covers treatments for major organ/bone marrow transplants, multiple sclerosis with persisting symptoms, open-chest CABG, permanent paralysis of limbs, blindness, stroke resulting in permanent symptoms, and cancer of a specified severity. The policy also provides coverage for HIV/AIDS treatment, mental illness, and modern treatments subject to certain limits and conditions."
+      ],
+      "error": null
+    }
+  ],
+  "generated_at": "2025-08-03T02:06:43.181830"
+}

@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "timestamp": "20250807_113927",
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_1.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201.pdf?sv=2023-01-03&st=2025-07-21T08%3A29%3A02Z&se=2025-09-22T08%3A29%3A00Z&sr=b&sp=r&sig=nzrz1K9Iurt%2BBXom%2FB%2BMPTFMFP3PRnIvEsipAX10Ig4%3D",
+    "processing_date": "2025-08-07T11:39:27.136019"
+  },
+  "document_info": {
+    "filename": "Arogya%20Sanjeevani%20Policy%20-%20CIN%20-%20U10200WB1906GOI001713%201_1.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 452255,
+    "text_length": 77967,
+    "chunks_created": 49,
+    "questions_processed": 1,
+    "answers_generated": 1,
+    "processing_times": {
+      "download": "0.16s",
+      "text_extraction": "0.12s",
+      "embedding_creation": "2.70s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "2.72s",
+      "qa_processing": "2.24s",
+      "total": "5.25s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "I have raised a claim for hospitalization for Rs 200,000 with HDFC, and it's approved. My total expenses are Rs 250,000. Can I raise the remaining Rs 50,000 with you?",
+      "answer": "Unfortunately, I cannot answer your question as I do not have enough information. To answer your question, I would need to know the details of your insurance policy, including the specific terms and conditions, as well as the nature of your hospitalization and any relevant medical history. Please provide me with this information, and I will be happy to assist you further."
+    }
+  ],
+  "summary": {
+    "total_questions": 1,
+    "total_answers": 1,
+    "processing_complete": true
+  }
+}

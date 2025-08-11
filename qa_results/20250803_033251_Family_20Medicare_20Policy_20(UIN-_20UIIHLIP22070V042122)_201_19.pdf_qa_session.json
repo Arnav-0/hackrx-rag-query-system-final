@@ -1,0 +1,43 @@
+{
+  "session_info": {
+    "timestamp": "20250803_033251",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_19.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:32:51.343731"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_19.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 2,
+    "answers_generated": 2,
+    "processing_times": {
+      "download": "2.23s",
+      "text_extraction": "0.30s",
+      "embedding_creation": "3.65s",
+      "faiss_indexing": "0.01s",
+      "rag_processing": "3.67s",
+      "qa_processing": "1.61s",
+      "total": "7.84s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period? (Request 5)",
+      "answer": "The grace period is the 30 days following the end of the policy period during which the policy can be renewed without a break in coverage."
+    },
+    {
+      "question_id": 2,
+      "question": "What is covered? (Request 5)",
+      "answer": "The insurance policy covers day care treatment, donor expenses, organ donor benefits, and multiple policies."
+    }
+  ],
+  "summary": {
+    "total_questions": 2,
+    "total_answers": 2,
+    "processing_complete": true
+  }
+}

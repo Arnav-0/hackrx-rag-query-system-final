@@ -1,0 +1,43 @@
+git {
+  "session_info": {
+    "timestamp": "20250803_033305",
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_23.pdf",
+    "document_url": "https://hackrx-pdf-documents.s3.amazonaws.com/documents/Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201.pdf",
+    "processing_date": "2025-08-03T03:33:05.475460"
+  },
+  "document_info": {
+    "filename": "Family_20Medicare_20Policy_20(UIN-_20UIIHLIP22070V042122)_201_23.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 590035,
+    "text_length": 100025,
+    "chunks_created": 61,
+    "questions_processed": 2,
+    "answers_generated": 2,
+    "processing_times": {
+      "download": "9.48s",
+      "text_extraction": "0.19s",
+      "embedding_creation": "9.34s",
+      "faiss_indexing": "0.02s",
+      "rag_processing": "9.37s",
+      "qa_processing": "2.88s",
+      "total": "21.94s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "What is the grace period? (Request 2)",
+      "answer": "The grace period is the 30 days after the policy period ends during which the policy can be renewed without a loss of continuity benefits."
+    },
+    {
+      "question_id": 2,
+      "question": "What is covered? (Request 2)",
+      "answer": "The policy covers hospitalization and day care treatment for illness and/or injuries, including surgical procedures and advanced technologies such as uterine artery embolization, high-intensity focused ultrasound, balloon sinuplasty, deep brain stimulation, oral chemotherapy, immunotherapy, intra vitreal injections, robotic surgeries, stereotactic radio surgeries, bronchial thermoplasty, vaporization of the prostate, and intraoperative neuro monitoring. The policy also includes a restoration of the sum insured, coverage for dental treatment, and emergency care."
+    }
+  ],
+  "summary": {
+    "total_questions": 2,
+    "total_answers": 2,
+    "processing_complete": true
+  }
+}

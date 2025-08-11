@@ -1,0 +1,13 @@
+fastapi[standard]
+google.generativeai
+python-dotenv
+requests
+PyMuPDF
+boto3
+cohere
+faiss-cpu
+numpy
+python-docx
+aiohttp
+psutil
+

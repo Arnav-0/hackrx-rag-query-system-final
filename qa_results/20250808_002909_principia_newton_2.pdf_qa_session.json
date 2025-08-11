@@ -1,0 +1,93 @@
+{
+  "session_info": {
+    "timestamp": "20250808_002909",
+    "filename": "principia_newton_2.pdf",
+    "document_url": "https://hackrx.blob.core.windows.net/assets/principia_newton.pdf?sv=2023-01-03&st=2025-07-28T07%3A20%3A32Z&se=2026-07-29T07%3A20%3A00Z&sr=b&sp=r&sig=V5I1QYyigoxeUMbnUKsdEaST99F5%2FDfo7wpKg9XXF5w%3D",
+    "processing_date": "2025-08-08T00:29:09.111471"
+  },
+  "document_info": {
+    "filename": "principia_newton_2.pdf",
+    "file_type": "PDF",
+    "file_size_bytes": 60451456,
+    "text_length": 1756496,
+    "chunks_created": 1111,
+    "questions_processed": 12,
+    "answers_generated": 12,
+    "processing_times": {
+      "download": "13.26s",
+      "text_extraction": "0.94s",
+      "embedding_creation": "83.19s",
+      "faiss_indexing": "0.04s",
+      "rag_processing": "83.27s",
+      "qa_processing": "52.67s",
+      "total": "150.23s"
+    }
+  },
+  "qa_pairs": [
+    {
+      "question_id": 1,
+      "question": "How does Newton define 'quantity of motion' and how is it distinct from 'force'?",
+      "answer": "Newton defines 'quantity of motion' as the measure of the same, arising from the velocity and quantity of matter conjointly. The motion of the whole is the sum of the motions of all the parts. This is distinct from 'force' in that force is a power of resisting, by which every body, as much as in it lies, endeavours to persevere in its present state, whether it be of rest or of moving uniformly forward in a right line."
+    },
+    {
+      "question_id": 2,
+      "question": "According to Newton, what are the three laws of motion and how do they apply in celestial mechanics?",
+      "answer": "The three laws of motion are: \n1. Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon. \n2. The alteration of motion is ever proportional to the motive force impressed; and is made in the direction of the right line in which that force is impressed. \n3. For every action, there is an equal and opposite reaction. \n\nThese laws apply to celestial mechanics as they describe the motion of planets, satellites, comets, and other celestial bodies. Newton used these laws to explain and predict the behavior of objects in space, such as the motion of the moon and the orbits of planets around the sun."
+    },
+    {
+      "question_id": 3,
+      "question": "How does Newton derive Kepler's Second Law (equal areas in equal times) from his laws of motion and gravitation?",
+      "answer": "Newton demonstrates that the force which retained the planet in its orbit was always directed to the sun, and that the force by which the planet moves around that focus varies inversely as the square of its distance therefrom."
+    },
+    {
+      "question_id": 4,
+      "question": "How does Newton demonstrate that gravity is inversely proportional to the square of the distance between two masses?",
+      "answer": "Newton demonstrates that gravity is inversely proportional to the square of the distance between two masses by using Kepler's laws and the motion of the moon."
+    },
+    {
+      "question_id": 5,
+      "question": "What is Newton's argument for why gravitational force must act on all masses universally?",
+      "answer": "Newton's argument for why gravitational force must act on all masses universally is that all bodies about the earth gravitate towards it, and the moon also gravitates towards the earth."
+    },
+    {
+      "question_id": 6,
+      "question": "How does Newton explain the perturbation of planetary orbits due to other planets?",
+      "answer": "Newton explains that the perturbation of the orbit of Jupiter is much less than that of Saturn's."
+    },
+    {
+      "question_id": 7,
+      "question": "What mathematical tools did Newton use in Principia that were precursors to calculus, and why didn't he use standard calculus notation?",
+      "answer": "Newton used his fluxionary calculus in Principia, a precursor to calculus. He didn't use standard calculus notation because it had not yet been invented."
+    },
+    {
+      "question_id": 8,
+      "question": "How does Newton use the concept of centripetal force to explain orbital motion?",
+      "answer": "Newton explains that a body revolving around a center of force with a centripetal force will have an orbit that is similar to an ellipse. He demonstrates this by showing that the force by which a body revolves in a circle is proportional to the cube of the distance from the center of force. He also provides corollaries and examples to illustrate his findings."
+    },
+    {
+      "question_id": 9,
+      "question": "How does Newton handle motion in resisting media, such as air or fluids?",
+      "answer": "Newton explains that the resistance of a body in a resisting medium is proportional to the quantity of matter in the medium. He also states that the resistance of a body in a resisting medium is dependent on the velocity of the body and the density of the medium."
+    },
+    {
+      "question_id": 10,
+      "question": "In what way does Newton's notion of absolute space and time differ from relative motion, and how does it support his laws?",
+      "answer": "Newton's notion of absolute space and time differs from relative motion in that absolute space and time are unchanging and independent of external factors, while relative motion depends on the comparison between two bodies. This supports his laws by providing a consistent and absolute reference frame for describing motion."
+    },
+    {
+      "question_id": 11,
+      "question": "Who was the grandfather of Isaac Newton?",
+      "answer": "Robert Newton was the grandfather of Isaac Newton."
+    },
+    {
+      "question_id": 12,
+      "question": "Do we know any other descent of Isaac Newton apart from his grandfather?",
+      "answer": "No, the descent of Sir Isaac cannot be traced with certainty beyond his grandfather, Robert Newton."
+    }
+  ],
+  "summary": {
+    "total_questions": 12,
+    "total_answers": 12,
+    "processing_complete": true
+  }
+}
