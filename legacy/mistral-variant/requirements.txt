@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+google-generativeai
+pinecone
+pypdf
+requests
+pydantic-settings
